@@ -1,0 +1,1201 @@
+months_as_customer,age,policy_state,policy_csl,policy_deductible,policy_annual_premium,education_level,occupation,incident_type,collision_type,incident_severity,authorities_contacted,auto_make,auto_year,total_claim_amount,fraud_reported
+271,46,IL,100/300,2000,2044.3897010793887,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2023,49763.761845986526,N
+277,77,IL,500/1000,1000,1849.718566367118,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,2020,44356.732372417835,N
+244,72,IN,100/300,1000,1807.104767065472,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,1997,69495.53050522404,N
+367,45,IN,250/500,1000,1961.547982003279,College,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2006,42138.26825834526,N
+556,43,IL,100/300,1000,2397.1482006591214,High School,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,Police,Toyota,1998,109789.99788110852,Y
+188,42,OH,100/300,2000,1722.5833413690225,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2003,27220.51292780618,N
+490,22,OH,500/1000,2000,1409.3917385252635,College,tech-support,Vehicle Theft,Rear Collision,Total Loss,Police,Ford,2003,141495.9675543781,Y
+462,52,OH,500/1000,2000,2243.1535012523427,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Ford,1999,47095.78981771222,N
+564,66,IL,100/300,500,1757.5684723598522,Masters,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,None,Honda,1998,140756.6473926093,Y
+28,79,OH,500/1000,1000,1171.348743268617,High School,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2014,71941.92488674834,N
+259,30,IN,500/1000,2000,811.8186219030242,College,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2002,45056.70645315815,N
+510,29,OH,250/500,1000,1983.7172638276402,College,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,1997,27565.873236257725,N
+53,19,IL,100/300,2000,1632.0696924718573,College,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2000,23154.14536336253,N
+144,65,IL,500/1000,1000,2220.0142425017048,Masters,exec-managerial,Vehicle Theft,Side Collision,Trivial Damage,Fire,Toyota,2022,43114.9082555539,N
+338,56,IN,250/500,2000,2224.1071800424575,Masters,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2005,30579.97632876939,N
+453,79,IL,250/500,500,2330.710697177662,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Major Damage,None,Ford,2021,68870.71083413794,Y
+99,42,OH,100/300,500,2455.2285224840393,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,2012,17060.6038563124,N
+460,50,OH,500/1000,1000,1664.983930625892,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2016,24890.17757612941,N
+481,64,OH,250/500,500,1131.9130792566757,College,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2023,42439.50349135642,N
+497,46,IL,100/300,2000,1739.7004436203329,College,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Honda,1997,148033.15837160457,Y
+288,57,OH,100/300,500,1940.943978600886,Masters,sales,Vehicle Theft,Front Collision,Trivial Damage,Fire,Honda,2017,15506.301142739303,N
+408,52,IN,250/500,2000,2352.508939346001,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2020,50518.486277398675,Y
+575,68,IN,500/1000,1000,2469.129510127903,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2016,49312.494542675806,N
+350,23,IN,250/500,2000,1719.079706737181,High School,exec-managerial,Vehicle Theft,Rear Collision,Trivial Damage,Police,Ford,2017,15376.481931335102,N
+117,43,IL,250/500,1000,937.484043249236,College,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2003,56637.49255740248,N
+447,56,OH,250/500,500,1540.6439277524148,High School,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Toyota,2023,91960.006242779,Y
+453,79,IN,250/500,500,1606.095509448453,Masters,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2020,62252.33172529332,N
+223,69,IL,250/500,500,826.0177184936541,Masters,sales,Vehicle Theft,Front Collision,Major Damage,Police,Toyota,2013,100313.62585800877,Y
+268,60,IL,250/500,1000,1456.3744842613162,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,1995,115148.4771857788,Y
+418,25,OH,100/300,500,1243.1806980010354,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2001,13862.362071624219,N
+99,52,OH,100/300,2000,1501.450050749425,High School,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2012,23751.23369120785,N
+62,66,OH,100/300,2000,1644.154024161232,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2019,29003.720077295882,N
+69,33,OH,500/1000,500,1298.4583118867097,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2019,46527.72892593506,N
+163,22,IN,100/300,500,2309.0971106891093,College,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Ambulance,Honda,2005,57937.36129090209,N
+194,44,IN,100/300,2000,938.2929270912296,Masters,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,1999,22492.105431839587,N
+182,61,OH,250/500,1000,1998.6434193043217,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2004,72976.5788821052,N
+348,30,IN,250/500,500,2435.6933324067213,High School,tech-support,Vehicle Theft,Front Collision,Total Loss,Police,Honda,2022,78571.20862818607,Y
+229,77,IN,500/1000,2000,1230.0832855817098,High School,tech-support,Multi-vehicle Collision,Rear Collision,Major Damage,None,Ford,2013,146930.2535619099,Y
+12,74,IN,250/500,1000,2429.7940925933385,College,tech-support,Single Vehicle Collision,Side Collision,Major Damage,None,Honda,2010,139026.37838909164,Y
+461,26,IL,100/300,2000,1964.0429933415949,High School,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2023,14988.884391781228,N
+119,22,OH,250/500,2000,1499.1336981951274,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Toyota,2016,65791.49980863747,N
+105,51,OH,500/1000,500,1505.1931539740308,College,exec-managerial,Single Vehicle Collision,Side Collision,Major Damage,None,Toyota,1995,51367.19648269973,Y
+458,27,OH,250/500,500,1442.3459337688369,High School,sales,Vehicle Theft,Side Collision,Major Damage,None,Honda,2015,95054.41353100936,Y
+118,71,IN,500/1000,500,2213.331533106252,High School,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,2012,68913.61252389051,N
+578,31,IN,250/500,1000,2168.5759347829153,Masters,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Honda,2001,63637.147558676974,Y
+481,55,OH,250/500,500,2132.210121659943,College,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2022,27346.958865646284,N
+126,30,IL,500/1000,1000,1876.7814523384338,High School,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,2010,30617.240784240876,N
+51,78,IN,100/300,500,869.4766476530141,High School,sales,Multi-vehicle Collision,Rear Collision,Total Loss,None,Toyota,1999,84508.26278223867,Y
+73,62,IL,100/300,500,956.8939965888683,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2009,52092.52921181808,N
+56,64,IN,250/500,2000,1623.6890748247363,Masters,exec-managerial,Vehicle Theft,Side Collision,Major Damage,None,Ford,2020,125995.54089375856,Y
+508,64,IL,100/300,1000,982.1924192776193,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2020,31561.00030948441,N
+537,61,IN,500/1000,2000,2313.8963772578213,College,sales,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2014,40547.74560729171,N
+518,54,OH,100/300,500,2329.400575146521,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,1996,23326.486659849088,N
+446,47,OH,500/1000,1000,1284.66178677954,College,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2018,72257.40684698189,N
+574,73,OH,250/500,1000,2379.9391815168956,College,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2009,45127.75490336829,N
+320,31,IN,250/500,1000,948.3933053024482,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Toyota,2005,143201.4342256934,Y
+321,37,IL,500/1000,1000,1036.0021148514347,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2003,62017.08949172649,N
+459,73,OH,500/1000,500,2395.1787765957642,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Ambulance,Toyota,2006,33442.14387228503,N
+379,36,IL,250/500,2000,1877.3895583243013,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,1998,28714.743672237095,N
+145,42,IL,500/1000,1000,2329.276774566766,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2017,44889.31097661305,N
+289,32,OH,100/300,2000,1706.8838563597465,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Honda,2001,47986.31369430415,N
+118,76,OH,100/300,500,2196.137417942422,Masters,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2009,134645.22917345184,Y
+292,53,IN,250/500,2000,2017.5044270460187,Masters,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2021,30927.19951279396,N
+210,79,OH,100/300,2000,1839.4722002389012,College,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,2009,59457.168954680055,N
+462,46,IN,250/500,1000,2388.423925107325,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2016,73301.46486917848,N
+431,57,IL,500/1000,500,893.0947859974533,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2003,20418.485628172813,N
+347,51,OH,500/1000,1000,1568.7704995126721,High School,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2005,7463.500268257876,N
+156,43,IN,250/500,2000,1161.5573333800846,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Toyota,2011,18352.697515231357,N
+318,68,IL,250/500,500,1148.7373888194122,College,exec-managerial,Vehicle Theft,Rear Collision,Trivial Damage,Police,Honda,2023,51873.19902882892,N
+114,66,IL,500/1000,1000,1644.9203129961234,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2013,16643.018444803438,N
+178,45,IL,500/1000,500,2273.8893920195896,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2002,7032.199437761262,N
+264,45,OH,250/500,500,969.0503676908868,College,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,Police,Ford,2018,122226.69318556592,Y
+151,50,IN,100/300,2000,2241.817762293702,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2010,18607.6576317348,N
+396,72,IL,250/500,1000,2212.1126611609243,High School,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1999,35705.87391434303,N
+115,49,IN,250/500,2000,1671.1780149992667,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,2003,45622.56609956502,N
+75,54,OH,100/300,1000,2198.392589049846,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2015,66129.08213018428,N
+287,74,IN,100/300,500,2285.6131318562757,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2002,23804.799542119832,N
+363,77,IL,100/300,2000,1113.4305651542375,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2015,50236.40820997911,N
+406,71,IL,100/300,1000,2045.3725652574255,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,1995,25243.341679414618,N
+73,70,OH,500/1000,2000,927.7342289508749,Masters,sales,Single Vehicle Collision,Side Collision,Total Loss,Police,Honda,2011,91279.35506067523,Y
+275,29,IL,100/300,2000,1334.8141465759986,College,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Police,Toyota,2021,73798.51815966821,N
+200,71,IN,500/1000,1000,1224.435615060616,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,2019,53499.86893378726,N
+335,24,OH,250/500,2000,1985.6144543196278,College,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2003,19444.92708392228,N
+526,34,IL,250/500,2000,1813.6587934194902,Masters,exec-managerial,Vehicle Theft,Front Collision,Major Damage,None,Toyota,1997,106067.7194003514,Y
+161,30,IN,250/500,2000,2306.1621720015182,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2004,70749.9033396837,N
+29,63,IL,100/300,1000,2104.220091182916,College,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2023,7819.757990469565,N
+3,66,OH,100/300,500,1594.4283031140094,College,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,None,Toyota,2018,78723.89916540818,Y
+140,21,IL,250/500,2000,2425.9066858510223,College,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,1999,63975.8760811664,N
+584,76,IN,100/300,1000,2402.6440160297134,High School,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Honda,2016,110773.67948788591,Y
+47,71,IN,500/1000,1000,1167.750839162141,College,sales,Single Vehicle Collision,Side Collision,Total Loss,Police,Ford,2003,142775.2283195213,Y
+89,73,IL,100/300,500,1807.9978892308955,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2008,69509.51123134428,N
+261,42,OH,250/500,1000,2049.8615126898694,College,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,1996,35633.990980302406,N
+301,57,IL,100/300,500,1616.9971814553016,High School,sales,Vehicle Theft,Front Collision,Major Damage,None,Ford,2023,140651.371944458,Y
+363,58,IL,100/300,2000,1205.7730532117298,High School,sales,Single Vehicle Collision,Side Collision,Major Damage,None,Ford,2015,118014.07717603004,Y
+363,27,OH,500/1000,1000,1188.66277459237,High School,sales,Vehicle Theft,Front Collision,Major Damage,Police,Toyota,2001,66075.98960483081,Y
+448,48,OH,250/500,2000,1717.9751455169544,Masters,sales,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,1997,14633.653856989353,N
+484,49,IN,100/300,1000,915.3230004787922,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Major Damage,Police,Honda,2021,66637.75869322724,Y
+227,46,IL,500/1000,2000,1810.472960688527,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2006,52458.69164588015,Y
+99,21,IN,500/1000,1000,1567.3579413604484,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Toyota,2001,44526.807215889654,N
+21,73,IL,500/1000,500,2346.1916686112913,College,sales,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,1999,113852.59476640855,Y
+524,66,OH,100/300,500,1756.6754867837503,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2006,40490.74300186679,N
+536,61,IL,100/300,1000,2365.441341286668,High School,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,1997,18909.415600749075,N
+386,70,IN,250/500,1000,2155.85047108322,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2005,78826.3555552178,N
+102,77,OH,250/500,2000,2343.291710073888,College,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Honda,2005,98050.6947257829,Y
+225,19,IL,250/500,1000,949.3730485462168,Masters,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2007,11188.140083031596,N
+428,59,OH,500/1000,2000,977.7653285684804,High School,sales,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Honda,2005,62421.99667280594,Y
+459,24,IL,100/300,1000,2321.1883153028966,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,1998,49810.68969739476,N
+301,42,IL,100/300,2000,1846.7614373018127,Masters,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2013,78189.89418643485,N
+312,49,IN,500/1000,2000,2457.1483756495313,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,1997,11114.486716432002,N
+24,78,IN,100/300,2000,1523.3386685617281,High School,sales,Single Vehicle Collision,Rear Collision,Total Loss,Police,Honda,1998,123535.02986657526,Y
+295,53,IN,100/300,2000,1270.6072552995877,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2013,26289.089645648375,N
+334,31,OH,500/1000,1000,1671.4458488498688,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,1999,69078.88200271843,N
+28,42,OH,500/1000,2000,1238.8268355919167,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1999,5677.280309716269,N
+361,27,IN,100/300,2000,1532.5087902250702,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2014,49091.32783327902,N
+156,61,IN,100/300,2000,2269.167502046087,High School,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Ford,2000,70584.12100367682,Y
+59,54,IN,500/1000,2000,1337.465378460476,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2011,48850.30253319415,N
+184,48,IN,100/300,1000,1676.5132485847253,College,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Toyota,2012,84265.34881209154,Y
+352,46,IN,500/1000,1000,1198.7541986692088,College,sales,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2009,67714.9789447386,Y
+588,57,IN,100/300,500,992.2866924301742,High School,sales,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2019,118952.67510315611,Y
+161,26,IL,250/500,500,1491.74353322888,College,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,2010,61432.08219616794,N
+279,30,OH,500/1000,500,1540.491635181986,College,exec-managerial,Vehicle Theft,Front Collision,Major Damage,None,Ford,2005,87567.22518817266,Y
+417,42,IN,250/500,1000,1203.8250224863568,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2011,38331.45895634012,N
+450,65,OH,500/1000,2000,1614.6091919705427,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2015,131376.62883195863,Y
+21,60,IL,500/1000,2000,1132.8225756620284,High School,tech-support,Multi-vehicle Collision,Side Collision,Major Damage,None,Honda,2017,139671.42898401222,Y
+373,21,IN,250/500,1000,1284.2839333352688,College,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2021,74720.44080664919,N
+351,24,IN,100/300,1000,2261.0068485770016,College,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,2001,44387.253775029516,N
+141,76,IL,250/500,1000,1822.740094248763,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2016,43638.13777502987,N
+50,21,IN,100/300,2000,2044.3287148955787,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Ford,1998,36780.369023657215,N
+432,50,IN,100/300,500,1330.8620362829533,High School,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,1997,110709.40360887808,Y
+554,35,IN,500/1000,1000,1527.9393453735452,College,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,2001,59338.76385489636,N
+353,54,OH,100/300,1000,1812.7762379212263,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2003,29252.867158664056,N
+381,61,OH,500/1000,1000,1576.6596962966269,Masters,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,2016,55211.52163986426,N
+303,48,OH,500/1000,1000,1141.587270720396,High School,exec-managerial,Vehicle Theft,Rear Collision,Trivial Damage,Police,Toyota,2010,35710.83897539029,N
+364,73,OH,100/300,1000,1214.2164173085732,College,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,None,Ford,2015,59292.91443793899,Y
+361,19,IN,500/1000,1000,948.9926694985255,College,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2021,22929.14991479492,N
+316,39,OH,500/1000,1000,2247.422428166663,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2004,42586.47493865073,N
+526,69,IN,250/500,1000,937.5627811871287,High School,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2015,52289.38249761202,Y
+110,48,OH,100/300,500,2327.0447663976,College,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2008,18112.89704453094,N
+12,77,IL,250/500,500,2441.897673960474,Masters,sales,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2022,81181.61330852596,Y
+467,22,IL,100/300,2000,1126.030174506163,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Toyota,2019,9362.284662910684,N
+263,63,OH,500/1000,500,1976.6742808800243,College,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Toyota,2022,111805.16742871859,Y
+483,79,OH,250/500,2000,1425.1908964913923,College,sales,Vehicle Theft,Front Collision,Total Loss,None,Honda,2022,98163.48465348623,Y
+471,38,OH,100/300,500,1033.0864997392985,College,tech-support,Single Vehicle Collision,Front Collision,Major Damage,None,Ford,2001,111894.81930077216,Y
+308,28,IN,500/1000,500,1252.232772609147,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2015,41618.08527663336,N
+105,66,OH,100/300,1000,973.6542004178148,College,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Ford,2018,81540.68957480128,Y
+200,76,OH,500/1000,500,1185.839980421119,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,2011,9998.903042051748,N
+483,41,IL,500/1000,2000,820.5844078993086,Masters,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,1999,43143.44670856839,N
+352,47,IL,100/300,500,916.8118152810553,College,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2004,6570.872077318461,N
+590,21,OH,500/1000,1000,917.7323206859619,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2019,44772.65999368687,N
+273,32,IN,100/300,1000,2377.7421885542844,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2017,12125.87742442285,N
+122,38,OH,100/300,1000,2187.1097962466492,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2017,70945.14949983786,N
+203,49,IN,250/500,500,1344.1017152856718,High School,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Ford,2016,78850.23046433812,N
+88,40,IL,250/500,2000,1382.0521812570291,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2016,45667.79041188862,N
+111,54,OH,500/1000,1000,1073.4418957281687,College,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,None,Toyota,2020,50933.16198270933,Y
+66,56,IN,250/500,500,1404.1537667657572,College,sales,Single Vehicle Collision,Rear Collision,Major Damage,None,Toyota,2007,103869.56673430391,Y
+70,28,IN,250/500,2000,2290.306295107941,College,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Honda,1999,14353.554268354286,N
+202,38,IL,100/300,1000,1853.3018736817291,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,1998,18598.94599441289,N
+594,47,IN,100/300,1000,1823.6475948892178,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2022,66878.70576350465,N
+350,53,IL,500/1000,2000,1357.9276811358295,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2017,22689.319935776533,N
+47,37,IN,100/300,500,1001.1715245697585,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2000,79334.48238659778,N
+254,47,IN,500/1000,1000,1797.0144567208017,College,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Toyota,2000,101807.87662388154,Y
+74,38,IN,500/1000,500,2393.50060016697,High School,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,1998,15010.997931195783,N
+569,77,IN,250/500,1000,2077.337646249378,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2018,40404.53256477487,N
+205,71,IN,500/1000,500,1255.8363341623726,High School,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2003,41567.83952550382,N
+203,32,IN,100/300,500,2437.770538163036,College,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2009,71160.1710711545,N
+305,54,OH,250/500,500,1588.6852273701716,Masters,sales,Single Vehicle Collision,Side Collision,Total Loss,Police,Honda,2019,144703.5987738723,Y
+573,34,OH,250/500,1000,1186.5961429643442,College,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2022,59211.07274063628,N
+22,19,IL,250/500,2000,2244.9581315171254,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,1996,12317.18826794748,N
+391,49,OH,500/1000,1000,2282.63069003821,College,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,Police,Honda,2020,83021.50648714975,Y
+447,66,IL,250/500,2000,1739.2731451306329,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,Police,Ford,2018,96393.13768123327,Y
+504,68,OH,500/1000,500,1117.4296028141705,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Honda,2002,78713.79580845755,Y
+268,23,IN,100/300,500,1082.2583328075323,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Honda,2010,69288.44427490648,N
+544,71,IL,100/300,500,999.9947798708529,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2005,42890.50801824787,N
+537,72,OH,500/1000,500,958.1518269820463,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,1998,58951.52167768689,N
+377,61,IN,500/1000,1000,1600.9854281857847,College,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Toyota,2009,115166.7918706426,Y
+546,69,IN,100/300,500,1391.5003996896833,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,2009,19344.531343594004,N
+272,78,OH,100/300,2000,980.7843346348168,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,1997,56474.539751457305,N
+191,32,OH,500/1000,500,916.4591912658652,Masters,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Fire,Ford,2019,27795.980093054284,N
+219,76,OH,250/500,2000,1752.749072666748,Masters,sales,Vehicle Theft,Rear Collision,Total Loss,None,Ford,2021,88975.93874264922,Y
+424,42,IN,500/1000,2000,2057.8370053037816,College,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2020,77468.25580300986,N
+375,26,OH,100/300,1000,1705.5490074946433,High School,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2013,70456.53796745959,N
+334,58,OH,250/500,1000,2063.428437843726,High School,exec-managerial,Vehicle Theft,Side Collision,Trivial Damage,Ambulance,Toyota,1998,9836.845343687564,N
+268,65,OH,500/1000,500,1790.7716196419324,High School,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Toyota,2008,135569.60938375394,Y
+482,34,IN,250/500,2000,2294.2641304798544,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,1995,6885.646870795455,N
+550,38,IN,100/300,2000,1805.8851759207532,College,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2023,52970.41708832614,N
+87,25,IN,500/1000,2000,1491.8522463782488,College,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Toyota,2016,75439.1580841847,Y
+142,57,OH,250/500,500,1838.326120828806,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2007,40571.63153234454,N
+318,66,OH,100/300,500,1474.5546400467379,Masters,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2016,143175.37194328164,Y
+494,28,IL,100/300,500,2487.7886262984193,High School,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2007,74707.00208548355,N
+453,75,OH,500/1000,1000,802.660678825504,College,sales,Multi-vehicle Collision,Front Collision,Major Damage,Police,Ford,2021,50210.384317588345,Y
+412,54,IL,250/500,2000,1734.2922164276442,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2011,10325.57483999416,N
+210,27,IL,100/300,1000,1036.081254874079,High School,sales,Vehicle Theft,Rear Collision,Trivial Damage,Ambulance,Honda,2003,50943.01012586144,N
+268,79,IN,100/300,2000,1301.5692030120656,Masters,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Honda,1995,11329.428540840676,N
+107,71,IN,250/500,2000,1530.8828315632518,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Major Damage,None,Ford,1997,57761.464473144086,Y
+118,65,IL,100/300,500,1999.4959664945018,High School,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,1995,44435.94491549928,N
+419,45,OH,250/500,1000,1379.0270831881958,High School,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2021,35722.1671171424,N
+344,73,IL,500/1000,1000,1659.273700447765,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2005,15184.178529795285,N
+485,47,IN,100/300,500,2220.316401849957,High School,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Police,Honda,1999,76693.91217164895,N
+278,62,OH,500/1000,2000,1720.392932490895,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,1999,40840.88360166818,N
+341,66,OH,500/1000,500,1382.1615640190125,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Ford,2006,22627.791110286882,N
+273,78,OH,500/1000,500,2048.782469306402,High School,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2012,51755.44686195801,N
+117,44,IL,500/1000,500,1818.5049945685528,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2016,45003.99715740219,N
+304,36,IN,500/1000,500,959.2431152000473,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,2014,69766.06418859088,N
+465,68,IL,500/1000,500,2271.481147561739,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Toyota,2008,95597.9275759937,Y
+147,50,IL,500/1000,1000,1330.2284360072767,College,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,1997,38623.92915270667,N
+320,59,IN,100/300,1000,1308.972500231858,Masters,exec-managerial,Vehicle Theft,Rear Collision,Trivial Damage,Police,Honda,2010,66484.83537385456,N
+542,24,OH,100/300,500,824.335972034002,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Ford,1995,84178.24047367617,Y
+384,26,OH,100/300,1000,1968.5908190316038,High School,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Fire,Honda,2000,27960.30056596949,N
+375,57,OH,500/1000,2000,2231.5265435775846,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2022,58031.485795002365,N
+27,72,OH,100/300,500,837.4457660804889,Masters,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Toyota,2001,40732.773975784374,N
+183,34,IN,250/500,1000,1655.2427163257219,College,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2004,48939.85913401394,N
+59,30,IN,500/1000,2000,2118.0884556853307,High School,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2012,35108.42231848952,N
+154,46,OH,250/500,500,2015.5658220461626,High School,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Toyota,2016,58023.23655917872,N
+428,26,IL,100/300,500,1772.0755781321614,College,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2012,71890.4108608051,N
+175,42,IL,100/300,2000,1083.820250870238,High School,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Ford,2015,137551.1226552616,Y
+101,54,IN,250/500,2000,1647.5703591597055,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2001,42530.08592826509,N
+31,53,OH,100/300,2000,2023.4114882379017,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2003,54301.51116275964,N
+28,20,OH,500/1000,2000,2456.8060792700608,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2006,34634.81807086275,N
+53,61,IN,250/500,2000,1969.6755545212236,High School,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,2007,33432.05365039522,N
+536,69,IL,500/1000,500,2032.256048835529,College,exec-managerial,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2019,146349.92408875882,Y
+421,47,OH,250/500,2000,1251.4908160296304,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,Police,Ford,2015,84180.37054921826,Y
+225,28,IL,100/300,500,1830.4491603869155,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2018,39349.68192526786,N
+218,61,IN,500/1000,2000,1789.754891605993,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2002,75704.32393205843,N
+441,59,IL,500/1000,2000,1858.1031906621943,Masters,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2004,28636.027934941496,N
+569,77,OH,500/1000,1000,2313.239933573225,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2003,56749.980298170754,N
+122,78,IN,250/500,1000,1955.3545656496833,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Ambulance,Honda,1999,51568.144266328105,N
+428,25,IL,500/1000,1000,2326.0469435525265,High School,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,Police,Honda,2006,134364.96640518238,Y
+357,28,IN,500/1000,500,1542.8930056315555,Masters,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2013,18207.160349794598,N
+450,33,IL,250/500,500,2443.9895584242595,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2002,17125.35771777214,N
+44,39,IL,500/1000,500,820.5752985193826,College,sales,Vehicle Theft,Side Collision,Total Loss,None,Honda,2004,128442.08580034177,Y
+349,74,IL,500/1000,1000,1617.5132492251153,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2007,5033.2086077905915,N
+404,37,OH,250/500,500,2082.2504546899386,High School,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,1997,9327.719631192414,N
+154,75,OH,250/500,500,2361.006447348243,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Ambulance,Toyota,2014,7063.938885531146,N
+256,22,OH,500/1000,2000,1542.2441226069022,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Major Damage,None,Toyota,2013,92750.18313281117,Y
+84,40,IL,250/500,1000,1645.8177486483737,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2014,70446.08860547119,Y
+367,20,IN,500/1000,1000,2178.4935877134612,High School,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Fire,Ford,2002,8573.094307737996,N
+254,48,OH,100/300,1000,1729.390884946506,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Toyota,2003,50001.16347553662,Y
+342,68,OH,100/300,500,2039.8861499495938,Masters,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2022,28256.34037570663,N
+411,65,IL,250/500,500,1261.4455819781404,College,tech-support,Single Vehicle Collision,Side Collision,Major Damage,Police,Ford,2019,87094.10081577652,Y
+32,27,OH,500/1000,500,1084.4462168018026,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2003,25163.505683963253,N
+563,42,IL,500/1000,1000,1427.7773093664198,High School,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2003,38661.02343099545,N
+593,74,OH,500/1000,500,852.4584373237232,Masters,tech-support,Vehicle Theft,Front Collision,Total Loss,None,Ford,2003,69524.06029564921,Y
+474,34,IN,250/500,500,1077.1600727837047,College,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,1998,33826.62788931011,N
+168,23,IN,500/1000,2000,887.8368268185338,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,1995,28162.581800550564,N
+514,40,IL,500/1000,1000,2281.403858124452,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,2013,42613.65961098004,N
+565,79,IN,100/300,1000,1321.5202191876401,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2021,35874.159534252685,N
+450,22,IL,500/1000,1000,1149.18239441265,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2001,75833.64370207276,N
+361,27,IN,100/300,1000,2466.6268596017144,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2020,38758.73948561083,N
+204,66,IN,250/500,1000,925.8717704509916,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,1997,20399.970403009986,N
+20,55,IN,250/500,500,1305.3943435224671,College,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2016,57184.81082415836,N
+481,26,OH,100/300,2000,1942.4952658788309,College,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2000,28468.054566023617,N
+560,68,OH,100/300,500,811.3596196806092,Masters,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2018,49068.94033320514,N
+237,26,IN,250/500,2000,1849.3233354428337,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2000,78275.52158292076,N
+379,46,OH,250/500,1000,2029.8612903450016,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Police,Ford,2020,79719.67148936576,N
+47,69,IL,100/300,1000,850.1568937468501,Masters,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,1995,21080.486224487344,N
+304,47,OH,250/500,2000,1366.1592820691772,College,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Ambulance,Ford,2012,65381.773887174706,N
+494,68,OH,250/500,500,1430.8919953312175,High School,sales,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,2003,20466.305381310493,N
+123,60,IL,250/500,1000,1999.2834114819266,Masters,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,2020,42457.382740012654,N
+256,39,IL,500/1000,1000,1492.975858565415,College,sales,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Honda,2005,41832.17970373738,N
+21,65,OH,100/300,2000,2069.5202872073205,College,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,1997,66059.42641933713,N
+153,69,IN,100/300,1000,2207.798609310783,College,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2008,73534.13329049444,N
+109,23,IL,500/1000,1000,1655.325203337618,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Major Damage,Police,Toyota,2016,102159.93960113582,Y
+558,40,IN,100/300,1000,1454.1661492758753,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2010,13816.347511266498,N
+235,79,IN,100/300,1000,2045.1035701815365,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2013,23115.263127626135,N
+118,36,OH,250/500,500,1173.2416694906633,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Honda,2022,47893.415288795055,N
+354,67,OH,100/300,500,1500.3287615579734,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2016,48155.70404646113,N
+305,43,OH,500/1000,500,1954.1261326323288,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2020,43085.37979690843,N
+380,49,OH,250/500,500,2298.6578733992865,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,2016,59258.2746766184,N
+429,36,IL,250/500,1000,1623.3855246955645,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2005,10677.47954823406,N
+333,35,IL,500/1000,2000,2166.4847268288595,College,sales,Vehicle Theft,Side Collision,Total Loss,Police,Honda,2009,73154.84359650488,Y
+122,77,OH,500/1000,1000,1394.9063972003878,High School,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Ambulance,Honda,2021,33441.99028853367,N
+429,65,OH,500/1000,2000,1395.3450848542416,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2020,61887.6410687293,N
+576,40,IN,100/300,500,2116.314561005812,Masters,sales,Vehicle Theft,Front Collision,Total Loss,None,Toyota,2004,107880.67545119405,Y
+300,47,IN,500/1000,1000,2067.780744429414,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2010,10772.875203565556,N
+222,55,IL,500/1000,1000,1182.5711894904825,College,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2007,66943.82804870227,N
+340,40,IL,250/500,1000,2115.226360322632,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2014,86834.72137943513,Y
+217,63,OH,250/500,1000,2326.462617828032,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2021,43565.078000700436,N
+27,65,IL,100/300,2000,2498.117440456594,Masters,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Ambulance,Toyota,2005,75017.8312593236,N
+459,69,OH,500/1000,1000,1412.7256061405265,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2013,35450.885127958296,N
+207,49,IN,500/1000,500,1669.780720421631,High School,tech-support,Vehicle Theft,Side Collision,Major Damage,None,Ford,2020,106339.53507126402,Y
+276,78,OH,500/1000,2000,1768.1236230928316,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2017,74613.65735854636,N
+14,37,IL,500/1000,500,890.6915948811261,High School,exec-managerial,Single Vehicle Collision,Side Collision,Major Damage,None,Ford,2005,133283.1901869076,Y
+458,71,IN,250/500,1000,1742.9691066261466,Masters,tech-support,Single Vehicle Collision,Rear Collision,Total Loss,None,Honda,1995,113594.0326826711,Y
+112,67,IN,250/500,2000,842.4425776040972,College,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Ambulance,Honda,2021,57472.96772165913,N
+438,55,OH,250/500,1000,1791.4243672710659,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2002,12118.133095050965,N
+239,62,IL,500/1000,500,1961.871421592765,College,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Police,Ford,2021,60306.95643280079,N
+366,32,IN,250/500,500,1369.9743851331027,Masters,sales,Vehicle Theft,Rear Collision,Trivial Damage,Police,Honda,2001,37654.52346318017,N
+276,75,IL,100/300,1000,893.8782852631484,High School,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,2018,12573.358011332082,N
+39,77,IN,500/1000,1000,1421.5126917067435,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,1998,55549.56561092978,N
+11,72,IL,250/500,2000,1757.794219622552,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,1999,40887.208719197144,N
+106,72,IL,100/300,2000,1279.2623729380396,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,1996,39382.35680985785,N
+32,34,OH,500/1000,1000,2312.1828287743974,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,2014,51582.31719968208,Y
+187,56,IL,100/300,500,2096.1598297472765,College,sales,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Ford,2002,19731.441190401303,N
+187,30,IL,100/300,1000,1040.0800237343542,College,sales,Single Vehicle Collision,Rear Collision,Major Damage,None,Ford,2000,135470.34500931975,Y
+6,74,IL,500/1000,500,1436.732013745288,Masters,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,1997,75417.12200309563,N
+596,79,OH,100/300,500,1224.4372196583913,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2016,61375.71290171894,N
+328,75,IL,500/1000,500,2365.2574055824803,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2007,75849.92991283214,N
+511,19,IN,100/300,2000,1814.7481739293153,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2001,75137.906504487,N
+143,69,IN,100/300,500,2348.0297192645166,High School,sales,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2004,63016.45563986654,N
+265,33,IL,250/500,500,1371.2120002831848,Masters,sales,Multi-vehicle Collision,Side Collision,Major Damage,None,Ford,2006,122459.82868476289,Y
+273,48,IN,250/500,1000,1158.32846390297,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2020,55804.48474166546,N
+227,66,IL,500/1000,2000,1511.5898854035315,High School,sales,Vehicle Theft,Rear Collision,Trivial Damage,Ambulance,Honda,2018,7257.79041584892,N
+371,54,IN,100/300,500,1660.7615259022552,Masters,sales,Vehicle Theft,Rear Collision,Trivial Damage,Police,Ford,2016,25809.850979371553,N
+210,73,IN,500/1000,500,2485.883324733168,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,1995,75161.33851456219,N
+579,51,IN,500/1000,2000,1219.319646869191,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2016,54643.52244777587,N
+105,29,IL,500/1000,2000,1927.9901096528688,High School,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2020,58784.04263541452,N
+433,38,IL,250/500,1000,2198.2409037933858,College,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Toyota,2015,123492.58473948942,Y
+70,75,OH,500/1000,1000,2334.1021565863757,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2010,21343.153118901013,N
+503,25,IL,100/300,1000,1231.6942122702835,High School,tech-support,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,1999,59873.720688266585,Y
+30,77,IL,100/300,500,2267.8917415804876,College,sales,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,2006,60326.50088750484,Y
+495,38,OH,500/1000,500,1045.325641226725,High School,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2014,52725.00119508151,Y
+209,32,OH,250/500,1000,929.947763767061,High School,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,1997,85081.91093350155,Y
+366,52,OH,500/1000,500,1110.5430532074358,Masters,sales,Single Vehicle Collision,Rear Collision,Total Loss,Police,Honda,2002,130840.57388936909,Y
+26,42,IN,100/300,500,2393.085206363451,College,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2020,35581.10787520492,N
+419,60,OH,100/300,500,930.5651821345166,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,2013,22361.007193474117,N
+128,30,IN,100/300,1000,1918.871701305875,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2010,21271.718439790966,N
+171,32,IL,500/1000,1000,1245.9830435276076,High School,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Ambulance,Honda,2001,21533.45031840642,N
+197,67,OH,250/500,1000,2127.63856819554,College,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2001,59862.23480323543,N
+146,59,IL,500/1000,2000,1224.155235460661,College,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2020,43557.15819134448,N
+416,58,IL,500/1000,500,1940.8583670461594,Masters,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2000,38043.01460092305,N
+113,35,IL,500/1000,1000,1317.6373056732164,High School,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2003,18588.74592875621,N
+494,59,IN,250/500,2000,1468.2766428509817,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2017,130496.37303992546,Y
+448,72,IL,100/300,2000,1275.8175088189257,College,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,1996,142646.37979561847,Y
+364,74,IL,250/500,1000,1333.301070488511,College,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Ford,2009,54025.80030092321,Y
+575,24,OH,100/300,500,885.974276501189,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2006,35787.18455454159,N
+71,33,IL,250/500,2000,887.1995432680665,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2022,61931.51994167288,N
+281,46,IN,250/500,500,1255.8964251663526,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,1998,90771.57706652253,Y
+534,46,IN,500/1000,2000,1373.4286220570868,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2009,27296.54032109949,N
+587,79,OH,250/500,2000,1412.8066587406415,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2020,7620.443480449134,N
+189,74,IN,100/300,1000,1884.4331867400347,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2015,62600.40764849072,N
+4,38,OH,500/1000,500,1825.4266815449348,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2009,66378.53185846514,N
+171,57,IN,100/300,1000,2438.499373493405,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,1997,29324.70330136385,N
+361,59,IN,500/1000,2000,1908.8001003251493,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2009,9495.747564598121,N
+588,26,IN,100/300,2000,847.3346428816028,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2004,11119.904000362876,N
+527,46,IN,250/500,500,2313.653345453952,College,sales,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2022,66590.10243707863,Y
+420,53,OH,250/500,1000,2035.6260127820037,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2010,79581.1450669155,N
+104,38,OH,500/1000,1000,1017.2169097429837,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,Police,Toyota,2001,51624.34432094537,Y
+556,64,IN,500/1000,2000,1904.6396794993093,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2007,139426.51182564138,Y
+190,63,OH,250/500,2000,1718.5089914945495,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,2002,72080.32914863805,N
+72,44,IN,500/1000,500,961.44096788824,College,sales,Vehicle Theft,Rear Collision,Major Damage,None,Ford,2014,63801.54870200517,Y
+437,75,IL,100/300,2000,1319.7647276603948,Masters,tech-support,Vehicle Theft,Front Collision,Total Loss,Police,Toyota,2011,98903.577530762,Y
+102,68,IL,100/300,500,957.2507444962384,College,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2005,68663.99397976826,Y
+299,43,IL,500/1000,2000,1272.3367774511612,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2003,11452.411777470741,N
+427,51,OH,500/1000,2000,1262.0370773362197,College,exec-managerial,Vehicle Theft,Side Collision,Major Damage,None,Ford,2000,75231.19270696871,Y
+563,42,OH,250/500,1000,2349.2766231336723,High School,sales,Vehicle Theft,Front Collision,Trivial Damage,Ambulance,Ford,2008,59929.13349481661,N
+348,28,OH,250/500,500,2389.0408563301116,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,2017,64251.11311699115,N
+348,47,IN,100/300,2000,2496.1739613173413,College,sales,Vehicle Theft,Side Collision,Trivial Damage,Ambulance,Toyota,2010,13560.497698222407,N
+506,69,OH,100/300,1000,904.4586932223388,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,2017,36122.03270597603,N
+513,69,IN,100/300,2000,1076.3145786968034,College,sales,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2022,17199.561132911385,N
+292,41,OH,500/1000,2000,1718.474118418616,Masters,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Fire,Toyota,2021,55879.391412725985,N
+39,63,IN,250/500,500,1654.2344906057845,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,2016,40762.915829984326,N
+90,40,IN,500/1000,1000,1101.1609894784635,High School,sales,Single Vehicle Collision,Rear Collision,Total Loss,Police,Toyota,2000,110333.41962120347,Y
+155,29,IN,100/300,2000,1381.1403853467564,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2016,11459.910429776024,N
+422,60,IL,250/500,500,1167.765721972406,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,1995,67652.93977131846,N
+503,42,IL,500/1000,500,1817.557088470192,High School,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2017,23554.981029375933,N
+53,59,IL,500/1000,2000,1689.782330567414,Masters,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2004,45724.8599453952,N
+294,64,IL,500/1000,500,1669.9026600949915,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2013,71267.35462776427,N
+334,77,IN,100/300,500,2431.644734688245,High School,sales,Vehicle Theft,Rear Collision,Major Damage,Police,Toyota,2019,141754.30096537445,Y
+345,29,IL,500/1000,1000,1015.8055033834536,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,2020,61756.856768519625,N
+315,60,OH,100/300,1000,807.1186541675283,High School,sales,Vehicle Theft,Rear Collision,Major Damage,None,Honda,2019,55541.58884422445,Y
+487,65,IN,250/500,1000,1468.3501201398258,Masters,tech-support,Multi-vehicle Collision,Side Collision,Major Damage,None,Ford,2007,66950.40918660586,Y
+114,30,IN,250/500,1000,1867.1672053254717,High School,tech-support,Single Vehicle Collision,Side Collision,Total Loss,Police,Ford,2017,128242.58122127879,Y
+440,40,OH,500/1000,2000,2158.5685508781294,High School,sales,Single Vehicle Collision,Front Collision,Major Damage,None,Honda,2012,131046.8217215466,Y
+168,52,IL,100/300,1000,1732.6003055929705,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Honda,2007,111861.0289093939,Y
+489,42,IN,100/300,2000,1154.1361630144806,College,exec-managerial,Vehicle Theft,Front Collision,Major Damage,Police,Toyota,2017,80282.98889787422,Y
+466,40,IL,250/500,2000,917.5610651214521,High School,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2009,6889.932111580222,N
+112,57,OH,100/300,1000,1021.8577513836476,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2011,14988.659425064256,N
+550,78,IL,100/300,2000,955.2249643259394,College,tech-support,Single Vehicle Collision,Front Collision,Total Loss,Police,Ford,2005,108482.7811305791,Y
+153,53,OH,500/1000,2000,838.3596698990902,Masters,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Toyota,2022,62169.53067266723,Y
+481,36,OH,250/500,500,1256.9559455513368,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2006,64301.83264251259,N
+542,27,IL,500/1000,500,2015.3292079552332,High School,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,None,Ford,2012,78328.44034925773,Y
+69,69,IN,100/300,1000,1579.481555717926,High School,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Ambulance,Ford,2014,65578.83649861097,N
+117,26,OH,250/500,500,801.5800086789338,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,1999,15359.396985518542,N
+151,56,IN,500/1000,500,1456.0971685927766,High School,sales,Single Vehicle Collision,Front Collision,Major Damage,Police,Honda,2020,128189.09129968897,Y
+375,59,OH,500/1000,1000,1657.575100837904,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,2020,16042.030580788773,N
+361,41,IL,250/500,2000,1429.3947156637805,College,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,Police,Ford,2019,82373.08256104236,Y
+584,68,OH,500/1000,2000,940.0901521653119,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2010,65661.97426187631,N
+126,46,IN,250/500,2000,1363.7486434833177,Masters,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,2011,116935.69842407483,Y
+566,38,IL,500/1000,500,1925.933355842224,High School,tech-support,Single Vehicle Collision,Side Collision,Total Loss,Police,Honda,2021,131194.62346378836,Y
+387,76,IL,500/1000,500,1087.0593877296715,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2002,69475.96888102498,N
+165,53,IL,250/500,2000,1668.8931854321509,College,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Ambulance,Ford,2011,39567.375365493644,N
+24,77,IN,500/1000,2000,1036.7196358099861,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Honda,2012,35583.352580462204,N
+488,58,IN,100/300,500,1468.3070569520346,College,sales,Multi-vehicle Collision,Side Collision,Total Loss,Police,Toyota,2014,104425.73370152508,Y
+550,78,IN,100/300,500,907.320845653543,High School,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2021,23747.966815162225,N
+128,75,IL,250/500,1000,1512.2486154251915,College,tech-support,Vehicle Theft,Front Collision,Major Damage,None,Toyota,2011,77686.99694920122,Y
+165,33,IN,250/500,1000,1147.211580826329,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Ford,1999,69655.71069324478,N
+327,35,IL,500/1000,2000,2378.973533169405,High School,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,1995,57917.20337372683,N
+599,51,OH,100/300,500,2075.4433499484367,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2018,7921.838476134817,N
+182,40,IN,250/500,2000,816.8481823349612,College,sales,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2020,103496.6673409444,Y
+363,67,IL,500/1000,1000,1254.0275126757651,Masters,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2020,30918.46894031098,N
+83,64,IN,500/1000,1000,1527.8637941512038,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2019,26852.080462830836,N
+112,47,IN,250/500,2000,2005.1284917146372,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,2020,79806.62011700042,Y
+477,18,IL,100/300,1000,1001.7230446067159,College,tech-support,Multi-vehicle Collision,Side Collision,Major Damage,None,Toyota,1995,145544.81914380676,Y
+391,40,IN,250/500,2000,1138.67346592303,Masters,sales,Multi-vehicle Collision,Rear Collision,Major Damage,Police,Toyota,2001,100370.83870840707,Y
+150,29,IL,250/500,1000,2057.097696505836,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2014,54752.190051101104,N
+44,32,OH,100/300,500,2448.3470961373746,College,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,1995,8232.508171124304,N
+334,33,OH,100/300,2000,1612.870170044935,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,1997,52075.16578691065,N
+1,58,IN,250/500,500,1755.1684426761813,College,tech-support,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,2014,113564.53219526133,Y
+56,59,IL,250/500,1000,1797.070027763663,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2009,61948.31413626539,N
+444,40,IL,100/300,1000,843.0926272486954,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2020,28707.59836602279,N
+130,74,OH,250/500,1000,1475.3615038287817,College,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2022,14243.559359941359,N
+586,41,OH,100/300,1000,1708.7506725657247,High School,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Ford,2012,122886.98044883412,Y
+559,73,IL,500/1000,1000,2297.5217729260794,College,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2003,81404.38069184325,Y
+480,35,OH,500/1000,2000,1631.3822807637816,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Ford,1996,141722.05918248626,Y
+46,53,OH,250/500,1000,2060.766388668211,College,tech-support,Vehicle Theft,Rear Collision,Total Loss,Police,Ford,2010,54106.817279040544,Y
+90,60,OH,250/500,2000,1813.937722863622,College,sales,Multi-vehicle Collision,Front Collision,Total Loss,None,Honda,1995,124860.87085818323,Y
+590,30,IN,250/500,500,1228.6938917424009,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,1996,55004.86473931923,N
+130,77,IN,500/1000,1000,1060.3456501427254,High School,sales,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2021,143871.4635374035,Y
+123,69,IN,500/1000,500,1844.0263995187806,Masters,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Police,Toyota,2015,34522.66402080815,N
+378,20,OH,250/500,500,2057.7753052206863,High School,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2015,45151.08260462426,N
+526,52,OH,250/500,1000,1250.6381833755734,High School,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Ford,2004,74762.39021469124,N
+516,29,OH,500/1000,1000,1096.802747120217,High School,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,1996,33480.30536162366,N
+2,74,OH,250/500,500,1698.7162267817685,College,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2005,15227.774560067437,N
+478,67,IN,250/500,500,2385.875073215276,College,sales,Vehicle Theft,Rear Collision,Trivial Damage,Police,Honda,2018,34087.57021783208,N
+242,68,OH,100/300,1000,907.2808274964286,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Toyota,2013,11405.227262204124,N
+298,29,OH,500/1000,2000,1131.429061547672,College,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2008,67098.23476266887,N
+232,24,IL,500/1000,1000,2404.4227893262278,High School,sales,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,1996,76240.83764893019,Y
+542,78,IN,100/300,2000,1423.5571450986563,High School,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Ambulance,Honda,2004,35318.12315802794,N
+279,36,IN,100/300,500,1250.8545128946096,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2010,28852.970877088992,N
+250,43,IN,250/500,2000,2078.010339061063,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,1996,6202.111734134234,N
+329,77,OH,100/300,1000,1490.9081121758318,College,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Ford,1999,45300.53726323859,N
+355,49,IN,100/300,500,1311.6427433737567,Masters,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Toyota,2010,65485.75740788213,Y
+461,56,IL,100/300,1000,1021.6003210735514,High School,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Ambulance,Toyota,2010,30639.932659861326,N
+284,71,OH,250/500,1000,2210.2619134282268,Masters,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,1999,78272.41595949669,N
+200,58,OH,100/300,2000,2370.2302238344096,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2013,20360.180679215715,N
+281,57,IN,500/1000,2000,1488.7525412532914,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,1996,65138.01263396045,N
+425,21,OH,250/500,1000,1026.6855944378296,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,2012,124236.99370897819,Y
+170,52,OH,500/1000,500,1945.8643746224266,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2020,49835.60100511355,N
+367,64,IN,100/300,2000,2464.3541293458347,High School,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,Police,Honda,2013,101448.96023120388,Y
+369,39,OH,500/1000,2000,941.4792125537228,College,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,2019,149680.91806811088,Y
+165,33,IN,250/500,1000,1482.8847176916202,Masters,tech-support,Vehicle Theft,Front Collision,Total Loss,Police,Toyota,2011,96940.68419892581,Y
+325,51,IN,250/500,2000,812.1415390060166,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Ford,2004,29692.29615060459,N
+49,47,IN,500/1000,2000,837.1394103765431,Masters,sales,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,1999,6458.6037776060875,N
+221,79,OH,500/1000,1000,2146.3881567897065,Masters,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Police,Ford,1998,40773.754446324034,N
+25,55,IL,100/300,500,2430.082184423697,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2018,40418.63742088689,N
+153,20,IN,100/300,2000,1547.2570010139277,Masters,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2000,9792.570653628038,N
+509,26,IL,100/300,500,2178.162069573906,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2013,55977.85839326255,N
+423,34,OH,250/500,500,2274.201502567299,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2016,45366.50764013564,N
+146,22,IL,500/1000,500,953.9510949215648,High School,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2013,50850.62421857946,N
+211,44,IL,500/1000,2000,1374.5686357987215,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2014,22871.725291481867,N
+530,45,IN,250/500,2000,1912.388981409858,College,sales,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Toyota,2011,47690.484734707075,N
+200,63,IL,100/300,1000,2443.4481868096836,Masters,sales,Multi-vehicle Collision,Side Collision,Major Damage,None,Ford,1997,105035.1278838751,Y
+311,78,IN,100/300,1000,883.8006376995079,College,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2018,15422.674391496845,N
+108,47,IL,500/1000,2000,2471.679306304185,Masters,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,1998,35383.104094089256,N
+418,68,IL,250/500,1000,2230.757412822716,College,exec-managerial,Vehicle Theft,Front Collision,Total Loss,None,Toyota,2008,131479.36675236587,Y
+269,24,IL,100/300,1000,1726.1618449693674,High School,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,1998,11717.451823723299,N
+152,21,IL,500/1000,500,2422.932806694417,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,1997,38329.67138383104,N
+241,53,IL,500/1000,1000,903.5394234998106,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,2003,79470.75993371804,N
+396,75,OH,100/300,1000,2035.9314959240278,High School,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2014,68884.27539954062,N
+523,22,IL,500/1000,500,2027.7673677451985,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2015,47697.87383091515,N
+441,37,IL,250/500,500,889.623602768652,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2010,39798.90630802856,N
+335,39,IN,500/1000,500,1894.6435270152,Masters,sales,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Toyota,2023,99954.83352046713,Y
+479,68,OH,250/500,1000,1304.1139023544454,Masters,sales,Multi-vehicle Collision,Rear Collision,Major Damage,None,Toyota,2009,63341.63355232071,Y
+375,76,IN,100/300,2000,1540.6425124078937,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2001,67113.94019925897,N
+471,22,OH,100/300,1000,2195.9421220245904,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,2015,67623.03392622218,N
+372,46,IL,250/500,1000,1912.1747854493221,College,exec-managerial,Vehicle Theft,Side Collision,Trivial Damage,Fire,Honda,2000,57251.67409048977,N
+291,52,IL,500/1000,1000,1905.3181829576106,College,sales,Single Vehicle Collision,Rear Collision,Total Loss,Police,Toyota,2001,126787.63636337113,Y
+188,51,IL,250/500,500,2133.2612088214187,Masters,sales,Single Vehicle Collision,Rear Collision,Major Damage,None,Honda,2004,77517.0112488068,Y
+346,62,OH,100/300,2000,2016.0479278995306,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2006,9282.075343095777,N
+155,71,OH,100/300,2000,2196.1410146338376,College,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Police,Ford,2020,47957.03997163151,N
+264,73,IN,250/500,500,2234.3389476074376,College,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2012,30679.63424718947,N
+93,58,OH,100/300,500,829.7469637785606,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,None,Toyota,2022,60949.09725544622,Y
+220,60,IL,250/500,1000,2016.5552188520358,College,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Ford,2023,117523.08375620375,Y
+426,27,OH,250/500,1000,1112.9722497136268,College,sales,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2016,82857.06327322943,Y
+536,56,OH,250/500,500,1286.4295721791343,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,1995,51916.78875249778,Y
+449,61,IL,100/300,2000,824.9001163632274,College,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Fire,Honda,2004,61923.262389052295,N
+115,32,IL,100/300,1000,2349.775953304408,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Ford,1999,35410.375724781385,N
+49,24,IN,100/300,500,2322.886743652331,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Major Damage,None,Toyota,1999,144729.9999420067,Y
+595,33,OH,100/300,1000,2152.483239637897,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2013,14774.032487925191,N
+559,61,IL,100/300,2000,1252.3723265134245,College,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2016,17914.81095677248,N
+99,50,IL,500/1000,500,1184.671468044472,College,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Ford,2020,23271.10939866457,N
+337,22,OH,100/300,1000,967.1863667033623,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2004,75537.2898884758,N
+143,42,OH,100/300,2000,1336.7259206098306,Masters,sales,Vehicle Theft,Side Collision,Trivial Damage,Police,Honda,2004,7109.112970844282,N
+429,55,IN,100/300,2000,1785.3144366015458,College,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,2020,25222.25065753871,N
+557,48,IL,250/500,500,2439.400497861177,High School,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,1995,27456.734360232997,N
+580,63,IN,100/300,1000,1507.4736088904683,High School,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2007,140610.0928680426,Y
+58,22,OH,250/500,2000,907.4112646623851,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2004,59890.45529648756,N
+313,43,OH,250/500,2000,2187.29648709435,Masters,sales,Multi-vehicle Collision,Rear Collision,Major Damage,None,Toyota,2015,84476.97668998741,Y
+558,69,IN,250/500,500,1894.323670752408,Masters,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2015,22735.61841790209,N
+328,32,IN,250/500,500,1972.6451204318723,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2021,6497.969943352109,N
+528,64,OH,100/300,500,2182.3414076189333,College,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Toyota,2020,67788.40587344996,Y
+18,60,OH,100/300,1000,1147.2359954918738,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2020,31905.688290716647,N
+425,41,IN,250/500,1000,1637.0239827921232,College,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2004,11125.98236497655,N
+455,40,IL,100/300,2000,1054.0416394811002,College,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2019,51721.55331375363,N
+131,52,IL,500/1000,1000,943.1621190010671,Masters,tech-support,Single Vehicle Collision,Side Collision,Major Damage,None,Ford,2018,135516.53449714728,Y
+129,21,OH,500/1000,1000,1944.8135391494354,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2023,71935.18204640088,N
+351,71,IL,250/500,2000,1198.3526116058956,College,sales,Vehicle Theft,Side Collision,Trivial Damage,Police,Honda,2005,32458.48384465634,N
+334,75,OH,250/500,2000,2061.4381681955924,High School,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Ford,2010,54486.0557627717,Y
+556,23,IL,500/1000,1000,1622.5913497592405,College,sales,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,2007,117234.82676428648,Y
+69,28,IN,100/300,2000,884.7622488785793,Masters,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Honda,2011,33275.57839690585,N
+2,44,IL,100/300,1000,1932.1101823367892,College,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,Police,Honda,2015,84167.45738184542,Y
+323,74,OH,500/1000,2000,1902.0368219322975,College,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2013,69495.55356375569,N
+387,64,IN,250/500,500,1857.9150644258445,High School,sales,Vehicle Theft,Front Collision,Trivial Damage,Police,Honda,2014,42640.21482683778,N
+172,79,IN,500/1000,500,1019.1343946249482,Masters,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2012,51592.02672627986,Y
+146,66,IN,250/500,500,2273.2126706123563,Masters,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Toyota,2020,54450.90392761713,Y
+401,38,IL,100/300,2000,1606.7253952695455,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2005,76270.94177085553,N
+530,57,OH,250/500,500,1799.4339523211847,College,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Ambulance,Ford,2023,59454.59945468558,N
+222,78,IN,500/1000,500,1322.0491637124228,High School,sales,Vehicle Theft,Front Collision,Total Loss,Police,Toyota,2010,118958.30655332298,Y
+404,44,IN,500/1000,500,2042.7175935371213,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2003,58197.2095355576,N
+237,32,IL,500/1000,2000,2249.3224962883505,High School,sales,Single Vehicle Collision,Rear Collision,Major Damage,None,Honda,2008,118332.636262773,Y
+502,62,IN,100/300,2000,2049.0907910439437,College,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2021,74246.45157604518,N
+235,52,IL,500/1000,2000,2499.083157801444,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,2011,64004.22610501556,N
+130,61,IN,500/1000,2000,1854.9466399398796,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Ambulance,Toyota,2014,35787.40352730345,N
+562,79,IL,100/300,2000,846.6999562720742,College,exec-managerial,Vehicle Theft,Front Collision,Total Loss,Police,Toyota,2004,112509.15526865286,Y
+211,32,OH,100/300,1000,1931.6058510641317,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2015,65478.6034846112,Y
+243,35,IL,100/300,1000,1274.8771249701513,College,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Fire,Toyota,2011,67732.98030320925,N
+156,47,IL,250/500,500,1462.1772441071948,College,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2011,6177.192919720974,N
+321,41,IL,100/300,1000,2365.067832408319,Masters,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2006,20697.95568756564,N
+206,76,IL,100/300,500,1483.8427032620216,High School,sales,Multi-vehicle Collision,Side Collision,Major Damage,Police,Ford,2018,118178.54977884547,Y
+293,74,IN,100/300,1000,2157.370958587024,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2002,19278.633972277603,N
+367,22,IL,500/1000,2000,1443.7957044879709,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2014,16936.93129953724,N
+304,26,OH,500/1000,2000,1505.7646492974277,Masters,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,Police,Ford,2003,66678.73351836741,Y
+284,36,IN,500/1000,500,1927.9335867188072,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Honda,2009,79306.16070449141,N
+221,76,IN,500/1000,500,2399.495840780524,College,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Ford,1996,142837.25519807916,Y
+480,36,OH,250/500,500,2095.7187690299397,College,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Ford,2005,88394.70089041552,Y
+437,32,IN,250/500,1000,2487.4634323698792,Masters,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2012,138125.06816818897,Y
+421,25,OH,500/1000,1000,1439.5237969083578,College,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2002,32214.93627463276,N
+197,38,IL,250/500,1000,849.8090532758113,High School,tech-support,Single Vehicle Collision,Side Collision,Total Loss,None,Ford,2018,120775.32076053982,Y
+177,42,OH,250/500,500,2464.16324540383,College,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2016,25044.401386029633,N
+80,21,IL,500/1000,2000,2275.945228824264,Masters,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,None,Honda,2023,148000.54631968169,Y
+457,57,OH,250/500,500,1578.9481689287672,Masters,tech-support,Multi-vehicle Collision,Side Collision,Major Damage,None,Ford,2007,81119.47378040092,Y
+545,32,IN,500/1000,500,2211.3449033877955,High School,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2006,51158.85652883045,N
+363,75,IL,500/1000,1000,980.6177043982528,Masters,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Toyota,2007,103005.23392123808,Y
+382,39,IN,250/500,2000,1902.8497360887482,Masters,sales,Single Vehicle Collision,Front Collision,Major Damage,None,Ford,2014,125016.0832954601,Y
+20,67,OH,100/300,500,2432.3707230508016,College,exec-managerial,Vehicle Theft,Front Collision,Total Loss,None,Ford,2010,138859.92804371525,Y
+396,59,IL,500/1000,1000,2117.3784029201233,College,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,2001,62145.07818073228,N
+96,25,OH,250/500,2000,1637.9236854938247,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,Police,Ford,2014,122144.9157109572,Y
+46,71,IN,250/500,2000,2013.2085266393626,College,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Honda,2002,122283.92039002123,Y
+113,67,IL,500/1000,1000,855.8563861586738,College,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2017,72998.99727139992,N
+512,37,IL,500/1000,1000,894.1116887952962,Masters,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2006,31745.668465578958,N
+357,51,IN,100/300,2000,1857.415620975267,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2002,102817.77214230172,Y
+396,66,OH,500/1000,500,911.8569702519062,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2001,35811.22966755708,N
+11,50,IL,500/1000,1000,861.1417855628017,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,1997,65571.94021722313,N
+128,46,IL,100/300,1000,1871.945252545632,High School,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,1996,20706.32531163907,N
+531,77,IN,100/300,1000,936.0310585880549,Masters,tech-support,Vehicle Theft,Side Collision,Major Damage,None,Honda,2002,134161.5459757815,Y
+359,60,IN,500/1000,500,2014.7559883583656,High School,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Ambulance,Ford,1998,19137.488959667084,N
+92,27,IN,100/300,1000,2075.462110102012,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1995,44137.3156478892,N
+598,54,OH,100/300,1000,1833.3668009376668,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,1996,107693.61233448397,Y
+270,50,OH,500/1000,500,1088.01808355852,Masters,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2011,10840.924181846807,N
+558,35,IN,500/1000,2000,1377.4774514152982,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2007,8686.129275888277,N
+12,31,IL,500/1000,500,1228.396976794922,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2023,72643.21788116665,N
+216,53,IN,100/300,1000,2129.285385639955,College,sales,Single Vehicle Collision,Front Collision,Total Loss,Police,Toyota,2017,136954.11688592183,Y
+51,25,IN,250/500,1000,1319.6936308778304,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2000,35477.480395809616,N
+141,69,OH,100/300,1000,1691.9429213655578,College,sales,Vehicle Theft,Side Collision,Trivial Damage,Police,Ford,2020,10197.837951406153,N
+56,20,OH,250/500,1000,1255.0363432303059,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2009,24731.002244314306,N
+84,57,OH,250/500,500,1510.546463623608,Masters,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2020,16233.2848760677,N
+396,21,OH,500/1000,2000,2065.5516853238414,Masters,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2012,64451.94296370334,N
+321,55,IN,500/1000,1000,1196.4188425167476,High School,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Fire,Ford,2013,6323.387013395439,N
+431,29,IN,250/500,1000,1282.031618546401,High School,sales,Vehicle Theft,Side Collision,Total Loss,None,Ford,2004,124088.32067219855,Y
+110,51,OH,100/300,500,2190.5379403935613,College,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2003,25037.394694099243,N
+48,36,IL,500/1000,1000,1544.2285114093538,High School,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2001,40145.13575911323,N
+381,78,OH,100/300,500,2434.6243288978862,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2009,39472.45657673452,N
+467,75,OH,100/300,2000,2142.9566500285136,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,1997,69638.28674711224,N
+215,58,IN,500/1000,500,946.977762104259,High School,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2017,77216.87256335282,N
+169,51,IN,100/300,1000,1724.8509410007784,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2020,78131.5377280761,N
+522,35,OH,250/500,2000,893.0664698413117,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2012,36959.17782293641,N
+65,27,OH,500/1000,500,981.137120267392,High School,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,1999,40054.05015859441,N
+99,49,IL,250/500,500,1710.202670369495,College,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2011,60460.5990413085,N
+130,26,IN,500/1000,1000,1022.4979355410792,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Honda,1998,103547.05745913382,Y
+350,19,IN,100/300,2000,1135.3125324839286,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Honda,2004,14332.56559600664,N
+379,55,IN,250/500,1000,1939.7593309802658,College,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2005,77601.6629034304,N
+445,21,IL,100/300,2000,1818.3187751630649,High School,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2008,69130.87894772661,N
+104,42,IN,250/500,500,1869.5496177495424,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,Police,Honda,2001,57190.67173164456,Y
+589,26,IL,100/300,1000,1655.2234204617353,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2007,59962.875295431164,N
+439,27,OH,500/1000,1000,1710.6221049377905,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2004,5366.334951518896,N
+270,64,IN,250/500,500,1635.954503132282,Masters,tech-support,Vehicle Theft,Side Collision,Major Damage,None,Ford,2016,61163.59293960616,Y
+465,39,OH,500/1000,2000,1265.9414325896928,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2008,68861.688623491,N
+47,55,IL,100/300,500,2180.7052983976773,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2010,8634.817435686675,N
+476,56,OH,250/500,1000,1070.1721036350916,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2018,76071.77438905003,N
+368,78,IL,500/1000,1000,879.8395180930344,High School,exec-managerial,Vehicle Theft,Front Collision,Total Loss,None,Honda,1995,126329.49119972816,Y
+177,70,IL,250/500,2000,1994.470279944457,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2005,43170.63357569647,N
+199,32,IN,500/1000,500,991.0562838478431,Masters,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Toyota,2004,110168.6608620465,Y
+20,39,IL,100/300,500,2025.9086853951028,College,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2019,67621.75812890875,N
+310,55,IL,500/1000,500,2378.4631783044233,Masters,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Police,Toyota,2012,35336.82983389321,N
+57,36,OH,500/1000,500,1458.2115660650884,College,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2009,45016.58251651846,N
+469,76,IN,100/300,1000,861.9232536129242,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Ford,2007,57853.62427927987,Y
+300,60,IN,100/300,500,2473.3473639838703,Masters,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,1995,5218.3788375341555,N
+268,42,OH,500/1000,500,1804.386987322363,College,tech-support,Single Vehicle Collision,Front Collision,Major Damage,None,Ford,2005,114604.6944096596,Y
+483,22,IN,250/500,500,1595.172748136928,College,sales,Single Vehicle Collision,Side Collision,Major Damage,None,Honda,2003,99044.90967359499,Y
+270,33,IL,250/500,2000,1877.4548591876392,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2009,50071.78962481229,N
+321,46,IL,100/300,1000,899.0680126529766,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,1995,46753.194241464036,N
+411,58,IN,500/1000,500,954.59026485217,College,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,2014,61700.318133055785,N
+104,23,IL,500/1000,1000,1346.6211150763813,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2008,76926.81319797244,N
+67,54,IL,100/300,2000,1493.668784724788,College,tech-support,Vehicle Theft,Side Collision,Total Loss,Police,Toyota,2009,65845.2440180763,Y
+435,61,IL,250/500,2000,1497.040437460963,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,1995,10284.550825021872,N
+234,39,IL,500/1000,500,2360.189692479773,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,2007,112625.92746624266,Y
+510,49,OH,250/500,1000,1553.1679602797735,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,1995,27964.694036156092,N
+585,69,IL,100/300,2000,1787.6465972737071,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,1996,10257.61102005815,N
+299,30,OH,250/500,1000,2307.6136170972304,College,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2013,65580.44699005358,N
+330,21,IN,500/1000,2000,1612.5992265923294,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,1997,49442.61370736201,N
+503,20,IL,250/500,2000,1247.1615018161815,College,sales,Multi-vehicle Collision,Front Collision,Major Damage,Police,Toyota,1999,126615.7101582778,Y
+199,22,OH,250/500,1000,2092.5298068775205,High School,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2014,64599.71692984168,N
+47,24,OH,100/300,1000,2408.328550717013,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2008,37901.352717484515,N
+10,77,IN,100/300,2000,1724.5924659738998,College,sales,Vehicle Theft,Rear Collision,Trivial Damage,Fire,Ford,2022,40507.62001955366,N
+91,47,OH,500/1000,1000,1616.1833075188867,College,sales,Vehicle Theft,Rear Collision,Major Damage,Police,Ford,2009,66290.26544773941,Y
+568,53,OH,250/500,1000,874.5978502268641,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,2010,74373.2711176276,N
+431,67,IN,250/500,500,2322.5950602085195,College,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,2020,77293.70090548914,N
+25,55,OH,100/300,500,891.0801513325935,Masters,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,2021,71075.30636110308,N
+490,18,OH,100/300,1000,2463.051288000106,High School,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2011,53989.03918683594,N
+178,67,IN,100/300,1000,1057.4779580807046,College,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2004,102659.49425897893,Y
+476,79,IL,250/500,2000,1994.8729548851722,High School,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2013,19534.184751751614,N
+458,38,IN,250/500,2000,2132.0926210629023,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1998,25137.505714812152,N
+406,55,OH,250/500,500,1948.4050266540964,Masters,sales,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2010,75547.99993895854,N
+63,75,IN,100/300,500,1997.639181899864,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,1995,54107.80352015662,N
+72,61,IN,100/300,2000,969.1435845070848,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,2004,27375.330769062406,N
+573,35,IL,100/300,1000,1753.9553611397964,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2012,51420.13720725753,N
+464,45,OH,500/1000,2000,1076.2473063065504,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2021,6378.574233143154,N
+216,53,OH,100/300,2000,1098.715917922604,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2011,11714.014759763173,N
+232,49,IL,100/300,2000,1554.555184938968,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,1998,34278.23345352154,N
+186,70,OH,100/300,500,1157.6325386007209,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2006,68221.24948543304,N
+176,50,IL,100/300,1000,2003.5113053920213,High School,sales,Vehicle Theft,Rear Collision,Major Damage,None,Ford,2015,126060.65813900618,Y
+451,64,OH,100/300,2000,1487.9999863595892,College,tech-support,Single Vehicle Collision,Rear Collision,Major Damage,Police,Toyota,2023,82048.68976555474,Y
+423,68,IN,100/300,500,1368.0431380525656,College,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Toyota,2023,83616.02577445199,Y
+564,67,IN,100/300,500,1035.0174615778972,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,2022,11079.467290820237,N
+286,40,OH,500/1000,1000,1261.902782051958,High School,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2018,50268.93407436542,N
+39,43,OH,500/1000,2000,1355.8015704329814,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2020,47110.84578025076,N
+115,29,IL,250/500,500,2025.9707559635913,College,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2004,47026.15057627426,N
+203,38,OH,100/300,500,1575.4698599036983,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2015,64178.04531515353,N
+326,46,IL,250/500,1000,1580.248520711093,High School,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,Police,Toyota,2019,75258.60066847241,Y
+4,62,IL,100/300,2000,1698.5931424436521,Masters,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Honda,2020,66615.16834172646,N
+19,51,IN,500/1000,500,2417.373833223506,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,Police,Toyota,2018,64810.079862712744,Y
+457,26,IL,100/300,500,1999.620867585709,College,tech-support,Vehicle Theft,Front Collision,Major Damage,None,Ford,2006,117512.98858444196,Y
+339,66,IL,250/500,1000,2177.742195546563,High School,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,Police,Honda,2002,51177.9876286642,Y
+495,56,IN,250/500,2000,1371.9655980897674,High School,tech-support,Single Vehicle Collision,Side Collision,Major Damage,None,Toyota,2001,110251.13635747286,Y
+268,73,OH,100/300,1000,1067.300630660197,College,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,1997,31046.574961450595,N
+558,51,OH,500/1000,2000,2472.115409555916,College,sales,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2008,71208.62747198726,N
+317,54,IN,250/500,500,2085.141943183122,Masters,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2011,43592.83372008504,N
+260,29,IL,100/300,500,987.2926044311763,High School,sales,Single Vehicle Collision,Rear Collision,Major Damage,Police,Toyota,2023,65642.6918821619,Y
+266,38,IL,250/500,1000,2280.6449197663223,College,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2009,62365.91225663515,N
+488,40,IN,500/1000,1000,2393.835573592475,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,2001,48472.43436513637,N
+147,45,IN,100/300,500,2300.1993314033307,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2005,75199.56342513332,N
+452,57,IL,100/300,500,2152.837443000053,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2013,46563.594158659915,N
+165,48,IN,500/1000,500,1045.785507407294,College,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2000,74173.08316126886,N
+435,72,IN,500/1000,1000,1722.0571523237459,High School,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2002,18473.398689809874,N
+24,31,IN,100/300,1000,1826.3837445239421,High School,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,1999,15010.165946159635,N
+164,29,OH,100/300,1000,1017.919723777785,College,sales,Vehicle Theft,Front Collision,Trivial Damage,Fire,Ford,2022,43954.826396260076,N
+569,78,IL,500/1000,1000,2470.3841690867475,College,tech-support,Multi-vehicle Collision,Front Collision,Total Loss,None,Toyota,2012,78254.08636624436,Y
+503,75,IN,250/500,500,2074.177905766527,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,1999,65247.843013852515,N
+253,30,IL,500/1000,500,1954.1314317913525,Masters,sales,Multi-vehicle Collision,Side Collision,Total Loss,None,Toyota,2021,104893.25244993376,Y
+481,79,OH,100/300,2000,864.2942321384601,College,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,2018,39040.146499695205,N
+402,66,IL,100/300,2000,1533.5638037409922,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2018,32188.22984915927,N
+566,59,OH,250/500,2000,1567.7862923820244,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2006,75807.10894477734,N
+86,54,OH,500/1000,2000,1976.1686438734355,College,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2011,40331.279711294395,N
+169,24,OH,250/500,1000,1315.473229421605,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2003,23756.185168545635,N
+592,48,IN,250/500,1000,824.675660696935,Masters,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Police,Ford,2018,52044.38004769837,N
+3,57,OH,250/500,1000,1838.4621419786456,College,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,2009,104359.5574911292,Y
+400,71,OH,500/1000,2000,1452.4451350416407,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2012,28745.182612055967,N
+533,26,IL,100/300,2000,2304.375469636443,High School,tech-support,Vehicle Theft,Side Collision,Major Damage,Police,Ford,2004,82455.41097309261,Y
+38,73,OH,250/500,2000,2045.1504805217637,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,None,Toyota,2009,54929.966240917,Y
+416,48,IL,100/300,2000,863.8389441020776,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2017,75529.77754591581,N
+439,32,IL,250/500,1000,992.3310940458402,High School,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Toyota,2007,108526.08755098465,Y
+158,62,IL,250/500,2000,2486.217857443391,Masters,sales,Vehicle Theft,Rear Collision,Major Damage,None,Ford,2004,143191.2732597456,Y
+478,48,OH,100/300,2000,1214.9088186443273,High School,sales,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2001,108645.95123747976,Y
+115,54,OH,100/300,500,1240.666067412377,High School,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,1997,140584.93899993057,Y
+91,46,OH,250/500,500,1560.2633593494347,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2014,41210.756999627774,N
+194,19,OH,250/500,1000,1264.3713546289068,College,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2010,24466.282495481195,N
+440,40,OH,250/500,500,906.1608030357627,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2014,24302.409380122554,N
+492,71,OH,500/1000,1000,2319.9553277383375,College,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Ford,2004,74985.37960783296,Y
+466,61,IN,500/1000,1000,1442.9515325842326,College,exec-managerial,Vehicle Theft,Front Collision,Total Loss,Police,Toyota,2019,60927.944536815994,Y
+26,67,OH,500/1000,1000,1998.6075831491446,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2022,60809.501428577765,N
+1,30,IL,250/500,2000,1409.2163106183084,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2002,22586.300508737746,N
+528,66,IN,100/300,2000,1563.5098036814263,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2020,23065.8547779112,N
+42,27,OH,500/1000,500,1626.2978212345574,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Major Damage,Police,Honda,2017,86146.53284985154,Y
+221,33,IN,500/1000,500,2459.333165203282,Masters,sales,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Toyota,2005,82018.62194040553,Y
+455,21,IN,250/500,1000,2435.9112734908076,Masters,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2019,42112.13424660651,N
+167,19,OH,100/300,2000,1331.6932366170872,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2013,17878.249173026612,N
+61,43,OH,250/500,500,854.9495510543535,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,1996,63377.89284091184,N
+573,33,IL,500/1000,2000,1896.2552738305355,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,2000,46335.60021460504,N
+560,57,IL,250/500,2000,979.5172732444396,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,Police,Ford,2013,68125.0255551552,Y
+175,34,IL,100/300,1000,955.1278205023817,College,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2016,55226.86675615965,Y
+563,25,IL,100/300,500,1028.0033586066434,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2018,12107.635327594548,N
+10,77,OH,250/500,500,833.5337689873983,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2000,34624.27029117744,N
+525,54,IN,500/1000,1000,1490.623463160738,Masters,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2020,75508.72224213982,Y
+268,75,IL,500/1000,500,2035.2275434641772,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2023,70345.77410908678,N
+390,39,IN,100/300,2000,807.6576176664908,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2018,38890.17834892084,N
+184,67,OH,100/300,2000,841.5257009990764,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2007,38994.626253629234,N
+154,53,IN,500/1000,2000,975.7426122433318,College,exec-managerial,Vehicle Theft,Side Collision,Trivial Damage,Fire,Honda,2011,78577.21168363071,N
+357,37,OH,250/500,500,1839.5412496226386,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Toyota,2001,9704.16285608441,N
+265,50,OH,250/500,1000,842.7375337857341,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2013,29703.355027566326,N
+69,41,IN,250/500,500,1685.4858622793058,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Major Damage,None,Honda,2022,134143.9759956245,Y
+5,64,IL,500/1000,2000,868.5612737875721,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Major Damage,Police,Toyota,2006,126425.56740241413,Y
+122,20,IL,500/1000,500,2380.7594508509537,College,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,Police,Honda,1997,136694.10428305122,Y
+336,70,IN,100/300,1000,1997.2404266541134,High School,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2015,69817.29516961679,N
+459,25,IL,500/1000,1000,1370.0750051919576,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Honda,2015,63880.389617263456,N
+418,24,OH,250/500,2000,1899.2559272178441,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Honda,2008,77172.72373807075,N
+24,74,IN,100/300,500,1025.4267842695788,College,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2014,5775.919735452496,N
+466,48,IL,250/500,500,1787.2531376554982,High School,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,1996,17807.02125877892,N
+172,39,IN,500/1000,2000,1995.2596363910359,Masters,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Police,Ford,2007,49628.47586928209,N
+325,65,OH,250/500,2000,1648.3614939369381,High School,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Honda,2004,68749.06948767578,N
+300,21,IL,100/300,2000,1395.463030137857,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Ambulance,Honda,2017,62095.659226280935,N
+51,53,IL,100/300,500,1986.5520445701432,College,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2007,28147.4486392963,N
+318,32,IN,100/300,1000,2070.4369034739066,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2007,54051.73082440703,N
+383,66,IL,100/300,500,2042.16296561532,Masters,tech-support,Vehicle Theft,Front Collision,Major Damage,None,Honda,2007,144498.47855558433,Y
+245,76,IL,100/300,1000,1229.52710369118,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,None,Honda,2001,80884.727478162,Y
+303,75,OH,500/1000,500,1466.3000226403435,Masters,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Honda,2007,23594.93373543554,N
+573,69,IN,100/300,500,1029.5648323569305,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2002,75585.16886378353,N
+464,71,IN,100/300,500,2452.790505667808,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2023,56814.012825486,N
+236,22,OH,500/1000,1000,1228.7440836708624,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2019,41254.40500115948,N
+8,65,IL,100/300,2000,1554.9921087981909,High School,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,1998,34375.66974016617,N
+317,45,OH,250/500,1000,1285.114356196353,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Honda,2015,40307.179429070224,N
+428,46,IN,250/500,2000,2447.914116492819,College,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2023,59103.63149454417,Y
+319,69,IN,100/300,500,2441.19818892664,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2019,71139.11006155121,N
+242,19,IN,250/500,2000,918.7652651639248,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Toyota,2005,29660.135343384023,N
+105,40,IL,100/300,2000,2155.8222142773216,High School,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Toyota,2009,55306.040035383005,N
+65,71,OH,250/500,2000,1914.1514390878706,Masters,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,2020,42281.69820130978,N
+314,70,IL,250/500,500,2334.890300007093,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Ford,2008,76278.48136115698,N
+572,69,IN,500/1000,1000,1827.631269839381,College,tech-support,Single Vehicle Collision,Rear Collision,Total Loss,None,Toyota,2023,84546.11514682688,Y
+128,60,OH,100/300,500,2160.6191203740873,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2004,42865.61113214803,N
+572,18,IN,250/500,1000,1493.1566675257113,High School,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2015,69695.36302087214,Y
+467,52,IL,250/500,500,1500.5591363753165,Masters,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,Police,Honda,2021,139881.53748063467,Y
+266,43,IN,500/1000,500,1671.1476068646032,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2017,21063.218955469012,N
+401,65,IL,250/500,500,1372.7672522304674,College,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Honda,2022,91659.22277841988,Y
+579,43,IN,250/500,1000,907.3728978790368,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2002,40337.94195336064,N
+86,32,OH,500/1000,1000,915.2538729077914,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Toyota,2002,113770.28510419288,Y
+286,53,IN,500/1000,500,2271.7363030815495,Masters,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,2006,112339.03870270475,Y
+43,74,IL,250/500,500,952.7037793725428,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2015,26566.509231569366,N
+514,36,IL,250/500,2000,2071.4702072294094,High School,sales,Vehicle Theft,Side Collision,Total Loss,Police,Honda,2016,127729.55758390734,Y
+159,45,OH,250/500,500,2327.6861781118755,High School,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2020,49278.572390289555,N
+524,39,IN,500/1000,1000,1709.9296488698255,College,sales,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2000,14477.760646025385,N
+419,25,IN,250/500,1000,1114.3742319137896,Masters,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,1997,55113.54964684289,N
+232,61,IN,250/500,500,1376.2897492746747,High School,sales,Single Vehicle Collision,Side Collision,Major Damage,None,Ford,2001,149201.59693968357,Y
+172,31,IL,500/1000,500,1912.856028976287,College,sales,Vehicle Theft,Rear Collision,Total Loss,Police,Honda,2006,58644.575317339855,Y
+288,28,IL,250/500,1000,1359.309740425796,College,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2000,68144.800585944,N
+245,57,IN,250/500,500,883.5694901564269,Masters,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2014,27421.079605983523,N
+37,27,IN,500/1000,500,1693.484935905811,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2007,7174.755825196101,N
+46,75,OH,100/300,2000,1846.5614743613153,College,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Ford,2008,59270.707831846354,N
+250,56,IN,100/300,500,991.2570265047556,College,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Honda,2021,64507.743641552115,N
+376,61,IN,250/500,2000,2032.2804510857968,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2006,37162.9261473043,N
+599,50,IN,500/1000,2000,1696.2841630258217,College,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Ambulance,Honda,2006,32381.275496330054,N
+360,19,OH,100/300,500,847.3446218906847,High School,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,None,Ford,2000,71563.97627258491,Y
+505,33,IN,500/1000,500,1067.7509317288664,Masters,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2011,5444.6161502658615,N
+180,79,OH,500/1000,1000,949.6102467694689,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2023,56493.98765858247,N
+525,48,IN,500/1000,1000,1217.7755307160094,High School,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2014,77804.87483333392,Y
+502,67,OH,100/300,500,1249.815090197751,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2021,95053.6539067076,Y
+321,21,IN,100/300,2000,1469.762309159314,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2023,37220.20575864101,N
+590,29,OH,500/1000,2000,2220.7267143013814,High School,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2012,43443.69701353524,N
+591,49,OH,100/300,500,1226.3571696903366,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,2011,37703.62234794408,N
+569,34,OH,250/500,1000,1921.057619816585,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,1995,75345.71296730163,Y
+68,40,IN,500/1000,500,1319.4799808573039,Masters,sales,Multi-vehicle Collision,Rear Collision,Major Damage,None,Honda,2004,137257.40192976446,Y
+532,78,IN,100/300,1000,1684.9699253085946,High School,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,2012,13058.99123314149,N
+469,43,IL,250/500,1000,1771.2440262362747,College,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Toyota,1998,79377.4595763922,N
+407,55,IL,500/1000,1000,1174.186711032578,College,sales,Single Vehicle Collision,Side Collision,Major Damage,Police,Ford,2017,108104.6491283915,Y
+209,51,IN,500/1000,2000,2077.8556039534196,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,1999,13016.397161679542,N
+370,62,OH,500/1000,500,2071.163824076938,College,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2009,82935.35242499546,Y
+57,69,IL,500/1000,2000,946.6235912167404,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2017,43975.09223494474,N
+581,23,IL,100/300,2000,1638.2304066388758,College,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Ford,2022,144329.83972456527,Y
+478,47,IL,250/500,2000,1917.6553562016902,High School,tech-support,Single Vehicle Collision,Side Collision,Major Damage,Police,Honda,2007,146090.41541289596,Y
+412,63,IN,250/500,1000,1738.777876295539,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2020,40630.92350376829,N
+446,48,IN,250/500,500,1492.1793073941126,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2023,67560.14288077882,N
+124,66,OH,500/1000,500,1483.0492395667184,College,tech-support,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Toyota,2003,13116.998507416145,N
+24,53,IL,500/1000,500,854.2041518546066,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2005,51636.84234428118,N
+34,34,OH,500/1000,2000,1581.121611785281,College,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2018,59635.3209168944,N
+436,79,IN,250/500,2000,1060.172415178496,High School,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Ford,2008,107056.14046246064,Y
+460,36,IL,250/500,2000,1210.6945011404168,Masters,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2004,75649.35851629038,N
+545,21,IN,500/1000,500,1295.3534562352447,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Ford,1998,72458.98134153764,N
+472,59,IN,100/300,1000,1424.1954845331966,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2000,51885.95688000155,N
+110,77,IL,500/1000,500,1256.618574551846,Masters,sales,Vehicle Theft,Rear Collision,Major Damage,None,Honda,2008,80765.50873563366,Y
+360,42,OH,500/1000,2000,1020.5006385830457,High School,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2017,62919.437348989835,N
+391,22,OH,500/1000,1000,1928.2976141746353,High School,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,2017,10745.807319583493,N
+36,58,OH,100/300,1000,1894.2547011271797,Masters,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Ford,1998,132029.29606091772,Y
+509,22,IL,100/300,2000,830.3174433291596,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,1997,75757.1080448964,N
+263,34,OH,500/1000,2000,1397.3050889133756,High School,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,Police,Honda,1999,84986.16942224785,Y
+5,33,IN,250/500,1000,1528.8327409775184,Masters,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Ambulance,Ford,2021,10574.86635202594,N
+221,74,OH,500/1000,500,1875.550959230312,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2015,49267.339805476906,N
+57,18,IL,100/300,1000,1907.0361105620889,High School,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,2010,90662.55175499839,Y
+25,66,IN,250/500,500,1512.7237238422417,College,exec-managerial,Multi-vehicle Collision,Side Collision,Major Damage,None,Toyota,2018,55003.58364347567,Y
+282,32,OH,500/1000,2000,1759.0158043953938,High School,exec-managerial,Vehicle Theft,Front Collision,Total Loss,Police,Ford,2013,90944.79376273091,Y
+519,69,IN,100/300,2000,2351.2245921916265,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,1997,54860.00329003137,N
+516,44,IL,100/300,2000,1630.169352107369,College,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2010,34680.2647525039,N
+309,53,IN,500/1000,500,1814.27190500714,High School,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Fire,Honda,2006,16803.388615165066,N
+133,62,OH,500/1000,500,1162.1974962461104,College,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,1996,48724.88597887367,N
+566,74,IN,250/500,1000,1305.737538987536,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2007,48206.06592608703,N
+556,64,IN,250/500,2000,2449.9746654665128,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2020,15103.679815229432,N
+543,50,OH,100/300,1000,928.9476473800034,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,2020,6476.241153606028,N
+584,39,IL,500/1000,500,1005.6996047705129,High School,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Ford,1995,20523.972725008967,N
+266,45,IL,100/300,2000,813.2327494572442,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2010,72443.77302361735,N
+386,66,IN,100/300,500,925.98487381066,College,sales,Vehicle Theft,Side Collision,Trivial Damage,Fire,Honda,2016,21105.134384117242,N
+77,55,IN,100/300,1000,1041.2864582909776,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2012,57366.15901208546,N
+91,56,OH,100/300,500,1283.8374497523012,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2020,39551.37301116003,N
+289,28,OH,500/1000,2000,1549.453691594277,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2003,55302.73056094204,N
+474,39,IN,250/500,1000,1599.4234450588824,College,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2002,12350.40611532063,N
+133,59,OH,250/500,1000,2136.6979174136723,Masters,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2020,67458.4303267471,N
+271,18,IN,250/500,1000,1483.6658491347448,College,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,None,Honda,2005,65588.06975298058,Y
+597,79,IN,500/1000,1000,1489.186733446571,College,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,1997,15838.64179302127,N
+237,34,OH,500/1000,500,1060.6034728761585,College,sales,Vehicle Theft,Front Collision,Total Loss,None,Toyota,2020,56440.51160150432,Y
+563,67,IL,500/1000,2000,1214.5326409423792,High School,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2001,123722.76772498268,Y
+551,43,IL,500/1000,1000,1519.228388754021,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Ford,2009,40319.06198132266,N
+66,19,IN,500/1000,1000,1930.1731895864157,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Major Damage,Police,Ford,2017,77555.66701212287,Y
+375,38,OH,250/500,1000,2130.0728746955806,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,2011,79037.58797226533,N
+451,56,IN,100/300,1000,2189.340757278789,College,tech-support,Vehicle Theft,Front Collision,Total Loss,Police,Honda,2015,90035.55942699584,Y
+454,36,IN,500/1000,1000,1986.726375413703,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2007,114953.24310653898,Y
+505,21,IN,500/1000,2000,2354.5486285818806,High School,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,2022,105394.17338546374,Y
+306,64,IL,100/300,2000,2104.2048582862244,High School,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2020,46401.36292217384,N
+464,39,IN,100/300,500,804.4746644852999,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2011,69879.68974882702,N
+548,68,IN,100/300,1000,925.0882006324745,High School,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2019,58884.51337423751,N
+75,53,IL,500/1000,500,2071.8750583487836,High School,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Ford,2006,28518.134904802308,N
+204,21,IN,500/1000,2000,2248.2095701996514,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Honda,2019,67386.80887894877,N
+556,52,OH,100/300,500,1777.8540982067616,High School,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2000,25211.75376000225,N
+331,19,IN,100/300,2000,1164.7460862610037,College,tech-support,Single Vehicle Collision,Side Collision,Total Loss,Police,Ford,2017,54470.69314188619,Y
+296,35,OH,250/500,500,1236.5081764144525,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2022,34933.19746680695,N
+273,18,IN,250/500,500,933.9907313127328,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2014,43805.09673687246,N
+152,47,IL,250/500,500,1022.4320142929936,College,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,None,Honda,2008,80535.32135477898,Y
+106,44,IL,100/300,1000,2292.2681576352743,High School,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2001,49702.26207123508,N
+530,68,IL,100/300,500,1777.2781417687204,College,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Toyota,2019,127113.60481708222,Y
+86,72,OH,500/1000,500,1001.1870673203924,High School,tech-support,Single Vehicle Collision,Side Collision,Total Loss,Police,Ford,2010,135898.6391032117,Y
+71,45,IN,100/300,1000,2336.766015394929,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2020,9180.164487605158,N
+244,74,OH,100/300,2000,2463.1533099565804,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2001,5376.912752398395,N
+461,19,OH,250/500,1000,1643.7161259270101,Masters,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2022,32918.397138955355,N
+63,69,IN,100/300,1000,1739.2559096446244,High School,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,None,Toyota,2010,121704.79387071048,Y
+175,26,IN,100/300,1000,1605.0681475768988,College,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,Police,Ford,2006,105838.4477570222,Y
+78,75,OH,100/300,500,1008.2825423130596,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2011,32534.96264826988,N
+354,45,IL,250/500,2000,2499.158822504478,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2003,63230.249151657736,N
+39,33,OH,500/1000,500,2200.7666615670114,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2008,75393.9196833879,N
+179,43,IN,100/300,2000,1458.1218652509522,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,2014,64786.63293618739,N
+66,23,OH,250/500,500,800.3148320022527,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2022,47409.22745555812,N
+199,56,IL,500/1000,1000,1116.616395109617,Masters,tech-support,Vehicle Theft,Rear Collision,Major Damage,None,Ford,1997,88977.53196222874,Y
+559,63,IL,100/300,1000,856.8105909986011,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2008,10973.120471676739,N
+295,78,IL,500/1000,1000,1435.1893913933875,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Ambulance,Toyota,1998,18492.22390511291,N
+465,21,IN,100/300,500,2377.2771048010836,College,sales,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2021,53216.52703226314,Y
+444,25,IL,500/1000,1000,813.9793233611156,High School,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1996,7571.875873290677,N
+220,50,OH,100/300,500,1153.7869939148627,Masters,sales,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,1999,79151.69281511923,Y
+419,25,OH,500/1000,500,843.2601436015664,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2013,78890.54944333203,N
+389,34,OH,100/300,1000,1238.868885019413,High School,sales,Vehicle Theft,Side Collision,Trivial Damage,Fire,Ford,2022,14109.857818034561,N
+310,54,IL,500/1000,2000,947.471205266756,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Toyota,1998,148294.4921620221,Y
+271,41,IL,250/500,500,2103.7791747935707,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Toyota,2016,50923.346663029755,N
+497,34,IL,100/300,1000,1210.051516867639,College,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,2011,44918.43553563355,N
+558,51,IN,500/1000,500,1246.8971933818543,College,sales,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2013,26364.209822056975,N
+363,33,OH,500/1000,1000,924.0461659736691,High School,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,Police,Honda,2007,64549.144724782636,Y
+440,63,OH,100/300,1000,910.8396034004558,College,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Honda,2001,53185.67625282601,Y
+432,70,IL,100/300,500,890.3050611383019,High School,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,2002,45407.94395863371,N
+379,65,IN,100/300,1000,857.2055646295963,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2011,36383.5092287171,N
+437,68,IL,500/1000,1000,1721.6337658204834,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,2001,37058.144064242,N
+95,53,OH,500/1000,500,1518.8553335636645,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Ford,2007,113040.09260359994,Y
+99,68,IL,500/1000,2000,1160.0587905886312,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,2013,29109.685846085336,N
+222,24,OH,250/500,2000,2340.8021588625984,Masters,sales,Vehicle Theft,Front Collision,Minor Damage,Fire,Toyota,2017,57516.099413400065,N
+2,39,OH,100/300,2000,2001.5438574745847,Masters,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,2021,50542.2087723793,N
+65,78,IL,250/500,500,828.7662838904033,Masters,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2001,45957.41060024681,N
+498,19,IN,500/1000,1000,1348.1569933142516,College,sales,Vehicle Theft,Side Collision,Major Damage,None,Ford,2018,54048.78243283044,Y
+16,30,OH,100/300,1000,1937.4360286658816,College,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Honda,1995,74465.61308005128,N
+28,75,IN,250/500,2000,1616.4024129007453,Masters,tech-support,Multi-vehicle Collision,Front Collision,Major Damage,None,Toyota,2014,54856.66530592959,Y
+23,25,OH,500/1000,1000,2424.3801009093095,College,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2008,64369.16072617339,Y
+271,39,OH,250/500,500,2349.0983275349413,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2018,25944.895853074235,N
+594,29,IN,100/300,2000,1278.1420346468067,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2015,19460.2096007455,N
+336,31,OH,500/1000,500,848.6730295206098,College,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2020,78040.83252827298,N
+50,64,IN,100/300,1000,2497.0716290845185,High School,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2006,31285.265173844593,N
+287,31,OH,100/300,2000,1628.9173446842537,High School,sales,Multi-vehicle Collision,Rear Collision,Major Damage,None,Honda,1998,70125.03645511696,Y
+478,24,IN,250/500,500,1819.0282665877116,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2013,76824.760610673,N
+559,32,OH,500/1000,1000,1876.0990545397776,College,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Ambulance,Ford,1996,43480.20671475786,N
+213,79,IN,250/500,2000,2276.150738205625,High School,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,2017,71478.22884682963,N
+241,76,IL,100/300,2000,2454.061546714518,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2012,25195.281822890574,N
+23,43,IN,250/500,500,1511.0489375343786,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2021,45222.377434788985,N
+517,67,IN,250/500,1000,1304.255465117661,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2021,58292.7152509726,Y
+230,75,IL,100/300,1000,1859.8448272799906,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,None,Honda,2000,147285.6604710343,Y
+109,68,OH,250/500,500,2296.9321819762267,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2004,66081.43979110062,N
+167,26,IL,500/1000,1000,1684.3615708866096,College,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,1997,32666.18911669169,N
+510,36,OH,500/1000,500,2013.6547929421783,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,None,Ford,2021,141034.63463086553,Y
+186,66,OH,100/300,2000,2221.046289750123,College,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2006,52071.49054870295,N
+279,57,IL,100/300,500,859.6104133318217,High School,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,2011,21141.548394978414,N
+538,72,OH,250/500,500,1084.1251094330992,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2007,38186.8485251028,N
+30,38,IN,100/300,1000,2099.217555449046,Masters,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,1997,38409.40162782004,N
+146,68,OH,100/300,500,1756.5120034412257,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Toyota,1999,66463.84390325533,N
+339,71,IL,500/1000,2000,1070.7811634940795,College,sales,Single Vehicle Collision,Side Collision,Total Loss,None,Honda,2008,90189.87079559665,Y
+351,52,IL,500/1000,500,954.7200717002788,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2000,44086.16791288178,N
+484,25,IN,500/1000,500,2340.1182626308955,Masters,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2008,38694.491894812934,N
+465,61,IL,100/300,2000,1345.7365946665932,College,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,1997,65200.685939471514,N
+286,45,OH,250/500,500,1836.266507627389,High School,sales,Vehicle Theft,Rear Collision,Total Loss,None,Ford,1996,55670.46513700466,Y
+559,31,OH,100/300,2000,1320.7857778436487,High School,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2017,45241.60032580995,N
+472,25,IN,250/500,1000,2334.7192811997265,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Honda,2009,34768.394299002146,N
+249,45,IN,100/300,500,1554.7064325554222,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2021,58794.764401844535,N
+167,36,IL,250/500,1000,2205.8133426429886,High School,sales,Multi-vehicle Collision,Rear Collision,Major Damage,None,Honda,2009,139474.9220975798,Y
+539,70,IL,100/300,2000,1036.619264688578,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2010,24427.9407590386,N
+300,37,IN,100/300,500,1119.939968855766,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2001,49834.68745421247,N
+347,77,IL,250/500,500,1128.1254751896877,College,sales,Vehicle Theft,Front Collision,Total Loss,None,Toyota,2001,137851.72090640158,Y
+62,65,IN,500/1000,2000,1801.6599298694546,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Honda,2001,82632.02573215927,Y
+590,73,IN,250/500,500,1400.334248578,College,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2019,69542.2586638349,Y
+552,78,IL,500/1000,1000,1691.5639706028285,High School,tech-support,Vehicle Theft,Front Collision,Major Damage,None,Ford,1995,113400.07674159881,Y
+13,34,IL,250/500,2000,1081.1815376523105,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2014,8335.789160236998,N
+244,27,IL,100/300,500,1907.2713798603493,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,1995,61435.481820182,N
+380,62,OH,250/500,500,1872.3255462783843,High School,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,Police,Honda,1995,61759.961659870176,Y
+272,78,IL,100/300,2000,1079.0511589503035,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,2006,20185.06565718125,N
+59,37,IL,100/300,500,2017.4169888104536,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2016,43181.24800174637,N
+406,63,IL,250/500,2000,1397.0689333854298,Masters,sales,Vehicle Theft,Rear Collision,Minor Damage,Ambulance,Toyota,2000,44426.454193962956,N
+439,42,IN,250/500,1000,1781.4809328338295,Masters,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,1997,16692.593265496012,N
+59,58,IL,100/300,500,1113.2241066405368,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2000,44319.34459278767,N
+527,23,OH,250/500,1000,1607.919095198241,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,1996,35126.79264212107,N
+562,48,IL,100/300,500,1638.5139430868603,College,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,Police,Honda,2008,112585.8397070117,Y
+17,29,IN,250/500,1000,1535.1605113288633,Masters,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Police,Honda,2019,19721.540010730707,N
+83,20,OH,500/1000,1000,2217.017373624415,Masters,exec-managerial,Vehicle Theft,Front Collision,Total Loss,Police,Honda,1997,60023.18781762861,Y
+189,75,OH,100/300,500,1097.844016970868,College,sales,Vehicle Theft,Side Collision,Major Damage,None,Toyota,1996,133445.42148916962,Y
+169,32,IL,100/300,500,1714.930431863485,High School,exec-managerial,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2014,115623.98932483586,Y
+281,25,IN,250/500,2000,2313.195731726676,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2012,51497.47185971254,N
+177,30,OH,500/1000,2000,981.4135619894068,Masters,tech-support,Vehicle Theft,Rear Collision,Trivial Damage,Fire,Toyota,2017,36521.76950406914,N
+106,65,IN,500/1000,500,1617.2595510965284,College,exec-managerial,Vehicle Theft,Rear Collision,Minor Damage,Fire,Ford,2007,51673.65173406982,N
+235,32,OH,500/1000,2000,2499.4444489115567,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,None,Honda,2022,76055.59659864489,Y
+194,53,IN,250/500,1000,1335.5951478417126,College,sales,Vehicle Theft,Rear Collision,Trivial Damage,Ambulance,Honda,2013,60812.82478871143,N
+467,39,IN,250/500,1000,1069.8884556905418,College,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Honda,1998,60511.20452731931,N
+184,57,IL,500/1000,500,864.2310457098117,Masters,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2021,47852.297725186785,N
+83,54,IL,500/1000,2000,2314.267506144526,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2021,103303.05614882556,Y
+146,20,IL,250/500,500,1406.872276638192,Masters,sales,Single Vehicle Collision,Rear Collision,Total Loss,Police,Toyota,2014,74067.27498452869,Y
+215,67,OH,500/1000,500,871.4098046119802,High School,sales,Vehicle Theft,Side Collision,Total Loss,Police,Ford,2014,57167.937967533464,Y
+12,36,IL,250/500,2000,2157.9121094948687,College,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2022,25049.716127200765,N
+321,74,OH,250/500,2000,2113.6650457289006,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2002,62562.187513198034,N
+145,51,IL,250/500,1000,2083.4638463535775,High School,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,2011,25397.383083356195,N
+277,66,IN,500/1000,500,2349.714707152466,Masters,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2013,77266.2199543138,N
+207,30,IL,250/500,2000,1448.7557751002266,Masters,tech-support,Single Vehicle Collision,Side Collision,Total Loss,None,Toyota,2003,88088.51221087686,Y
+451,31,IL,250/500,1000,1712.269137313067,Masters,tech-support,Vehicle Theft,Rear Collision,Major Damage,Police,Ford,2018,120018.75608304565,Y
+387,20,IL,100/300,500,840.9901268548763,High School,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,2012,54183.29763381351,N
+533,68,IN,250/500,1000,1878.1875979831452,High School,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,2015,71666.32055628745,N
+6,23,IN,500/1000,1000,1449.9544797524086,College,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,Police,Honda,2015,80992.99092291664,Y
+305,49,IL,500/1000,1000,1597.7798728044104,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,2006,6067.116779687449,N
+176,62,IN,250/500,2000,1785.0623127227725,High School,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,2008,67609.88694349554,N
+183,41,IL,250/500,500,2404.177240102441,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2004,106168.13893646104,Y
+246,70,IN,500/1000,500,1450.4010002405641,College,sales,Multi-vehicle Collision,Side Collision,Major Damage,None,Toyota,2018,149019.1789251672,Y
+198,45,OH,100/300,1000,1767.3742049926327,High School,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2015,29531.862950122897,N
+440,44,IN,500/1000,500,1188.1624222086277,Masters,tech-support,Vehicle Theft,Front Collision,Major Damage,None,Toyota,2022,88377.39303556239,Y
+382,67,IL,250/500,1000,1550.1892647599038,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2011,37036.82605257828,N
+177,27,IL,500/1000,1000,1917.9095148145911,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Honda,2023,52079.95516716993,N
+512,45,IL,250/500,1000,1523.9765535013444,College,sales,Single Vehicle Collision,Side Collision,Major Damage,None,Ford,2021,72817.7717129171,Y
+295,34,OH,250/500,2000,1358.4653923743672,High School,exec-managerial,Vehicle Theft,Side Collision,Major Damage,None,Honda,2015,52487.588201460545,Y
+44,72,OH,250/500,2000,1946.1389374028631,Masters,exec-managerial,Vehicle Theft,Front Collision,Total Loss,Police,Toyota,2008,113653.03094139835,Y
+519,32,OH,250/500,1000,2094.294415544917,Masters,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Honda,2008,16052.33016161834,N
+213,70,OH,100/300,500,1607.6575364285152,Masters,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2015,59803.016327216465,N
+498,49,IL,250/500,500,1896.7331106907252,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2008,8834.872858002289,N
+35,35,OH,250/500,2000,1823.5731112164945,High School,tech-support,Single Vehicle Collision,Front Collision,Major Damage,None,Honda,2009,63064.883169664834,Y
+59,72,OH,100/300,500,994.8879040957016,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2008,10126.071364226837,N
+155,76,IL,100/300,2000,2358.6872091704927,Masters,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2004,17741.5006104965,N
+426,18,IL,500/1000,2000,807.4357698811159,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,Police,Ford,2009,109762.89931955599,Y
+235,21,OH,100/300,500,1432.0650851667108,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2009,75281.62985798721,N
+468,45,IN,250/500,2000,1565.211263479906,High School,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2008,71223.16248731728,N
+216,18,IL,100/300,1000,1332.6504660805458,Masters,tech-support,Single Vehicle Collision,Rear Collision,Total Loss,Police,Honda,2019,131753.24159581208,Y
+399,40,IN,100/300,1000,2046.1411652682189,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2017,29211.087328538248,N
+297,26,OH,100/300,2000,1477.6902698338527,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2020,36253.149788542236,N
+335,20,IL,100/300,500,2096.309690491834,Masters,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,1995,75642.87296287468,N
+217,35,IL,250/500,2000,1879.2214651646696,High School,sales,Vehicle Theft,Side Collision,Major Damage,None,Toyota,2009,92623.14582647642,Y
+365,41,IL,500/1000,500,1509.7067453328825,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Toyota,2018,6327.833380492791,N
+167,69,OH,500/1000,500,938.019237985733,Masters,sales,Multi-vehicle Collision,Side Collision,Major Damage,None,Honda,2019,89245.18848685079,Y
+253,45,IL,250/500,500,2198.7283202724857,High School,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,None,Toyota,2022,120296.56635446435,Y
+132,48,IN,100/300,500,1484.6450287738426,Masters,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,2014,23726.02909853834,N
+542,29,OH,500/1000,2000,890.6782771088119,Masters,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,1995,13372.808399088903,N
+279,75,IN,500/1000,2000,871.476153329106,Masters,tech-support,Vehicle Theft,Front Collision,Total Loss,None,Toyota,1996,143113.1175568849,Y
+528,40,IL,500/1000,500,1167.5959204646852,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,1996,58440.65068497477,N
+490,68,OH,500/1000,1000,2340.632202454376,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Toyota,2012,46009.03436212128,N
+196,36,IN,500/1000,500,1731.9464137466578,Masters,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2011,47473.37161393284,N
+149,49,IL,100/300,1000,1503.9166530487523,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2013,14212.998414282814,N
+209,75,OH,250/500,1000,947.9570606556422,College,sales,Vehicle Theft,Rear Collision,Total Loss,Police,Honda,2001,53677.77927330899,Y
+351,56,IL,100/300,500,2057.7718592229594,High School,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2012,54782.5052091275,N
+587,21,IL,100/300,2000,1675.465678102186,Masters,sales,Vehicle Theft,Front Collision,Major Damage,None,Ford,2011,120070.45761873682,Y
+598,68,IN,100/300,2000,1018.4567634520564,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Ford,2015,67880.95483755281,N
+599,48,OH,250/500,2000,1738.0247823336822,College,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Ford,2019,56519.2802184691,Y
+1,23,OH,100/300,1000,838.2369603804189,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2023,51028.413639067105,N
+420,27,IL,250/500,500,1953.2121526309334,High School,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2012,66109.4001226922,N
+233,70,IN,100/300,1000,1307.9652089415667,College,exec-managerial,Single Vehicle Collision,Side Collision,Major Damage,Police,Ford,2006,103849.66507450596,Y
+205,66,IN,500/1000,2000,1045.608684210829,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,1995,79418.64343666815,N
+351,43,OH,100/300,2000,1654.3003653928145,College,sales,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,2014,26167.144708858334,N
+532,43,IL,250/500,500,1243.916145536231,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2001,66809.05853529753,Y
+508,32,OH,250/500,1000,1810.495952475424,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2018,33143.084937268606,N
+117,51,IN,250/500,500,1229.6625368723703,Masters,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Ford,1998,17322.34879643542,N
+262,18,OH,500/1000,500,1020.9497422519814,College,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2001,20662.77653389879,N
+257,77,OH,100/300,500,865.1226936274243,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2015,5419.561691140213,N
+127,71,OH,500/1000,2000,943.8662323841536,Masters,tech-support,Vehicle Theft,Front Collision,Total Loss,None,Honda,1996,100924.52505028751,Y
+508,32,IL,500/1000,1000,837.6712104256866,College,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,1999,64887.09001449219,N
+525,79,OH,250/500,500,1754.7474716454735,High School,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2014,57830.41581219313,N
+523,20,IL,250/500,500,1610.5518806306513,College,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2020,79790.33808880094,N
+372,53,IL,250/500,500,2443.8173669675407,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Honda,2017,75564.7660921023,N
+87,65,IL,250/500,2000,1120.4296848956858,Masters,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2007,26786.120420670773,N
+519,63,OH,250/500,2000,1877.851667428557,Masters,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Ford,2008,59332.81202698264,Y
+319,47,IN,100/300,1000,2389.959276389287,Masters,sales,Multi-vehicle Collision,Front Collision,Major Damage,Police,Toyota,2010,103189.09576590998,Y
+544,19,IN,100/300,1000,2395.3854903119372,College,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2018,63019.44598703667,Y
+279,42,IN,100/300,500,2392.515714189103,Masters,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,1995,71483.3758547943,N
+502,37,IL,100/300,500,1895.675201539154,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Ford,2021,117467.39920231618,Y
+295,41,IN,250/500,500,2427.438647193939,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2013,63497.16517915845,N
+229,76,OH,100/300,1000,2496.2334592941097,College,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2006,23216.467746859176,N
+175,73,IL,100/300,1000,1591.9812247838263,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Toyota,2018,43850.175229743836,N
+288,63,IL,100/300,1000,1119.412915463274,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Ambulance,Ford,2023,69464.57789356174,N
+565,52,IL,250/500,2000,2214.7838319566395,High School,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Police,Toyota,1998,29693.26090726827,N
+428,38,IN,250/500,2000,2292.189181727646,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2010,51400.75318016487,N
+84,23,IL,250/500,500,1595.3788531776836,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,None,Toyota,2003,116355.6919558561,Y
+4,77,IL,250/500,2000,857.9626863505595,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Honda,2005,16669.27432887559,N
+399,20,OH,500/1000,2000,944.4487236348238,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Major Damage,None,Honda,2002,142796.90617870446,Y
+48,35,IN,250/500,1000,1158.1566754568569,Masters,sales,Vehicle Theft,Front Collision,Major Damage,None,Toyota,2005,70533.98793390565,Y
+526,23,OH,500/1000,500,2073.4964843439802,Masters,sales,Vehicle Theft,Side Collision,Trivial Damage,Police,Honda,2005,57191.62682589267,N
+290,19,IL,100/300,2000,1892.3858568677192,High School,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2001,68330.42092190494,N
+138,20,IN,500/1000,1000,2035.2336360081674,College,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2008,43240.55422298021,N
+115,26,IL,100/300,1000,2381.9554459604733,College,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2012,55567.3587311399,N
+227,26,IN,250/500,500,2364.80291104361,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2014,19201.717076049878,N
+509,52,OH,250/500,1000,891.565594573664,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,1995,47463.94882380314,N
+197,36,IN,250/500,500,1101.2559456961071,College,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2004,72496.35529298197,N
+341,18,IN,100/300,1000,2445.987686634964,High School,sales,Vehicle Theft,Rear Collision,Major Damage,Police,Honda,2014,127327.6222666815,Y
+587,69,IN,500/1000,500,1571.550534664589,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Major Damage,None,Honda,1995,147394.05835732573,Y
+578,27,OH,100/300,1000,993.0427245339395,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2021,67680.66839184894,N
+405,75,OH,250/500,500,1605.4317159232978,High School,exec-managerial,Vehicle Theft,Side Collision,Trivial Damage,Ambulance,Ford,1999,16718.308568893757,N
+194,25,IL,500/1000,1000,932.0014561005943,College,tech-support,Single Vehicle Collision,Rear Collision,Total Loss,None,Toyota,2012,133853.49076537366,Y
+434,55,IL,100/300,2000,1420.5871718210692,College,exec-managerial,Vehicle Theft,Side Collision,Trivial Damage,Fire,Toyota,2018,31066.874548370146,N
+85,21,OH,100/300,2000,2313.534575563207,High School,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2013,50288.55238859536,N
+534,75,OH,100/300,1000,1800.9506996063901,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Ambulance,Toyota,2006,68900.81371162823,N
+81,57,OH,500/1000,2000,821.4074415347411,College,sales,Vehicle Theft,Side Collision,Major Damage,Police,Ford,2007,143381.8016807282,Y
+573,27,IN,500/1000,500,1017.1626980225715,College,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,2020,118247.9066236862,Y
+316,65,IL,100/300,1000,940.0000835724888,High School,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2011,68765.82362014908,N
+292,34,OH,500/1000,1000,974.8157873090676,High School,exec-managerial,Vehicle Theft,Front Collision,Total Loss,None,Ford,1998,59506.51232570605,Y
+195,74,IN,250/500,1000,2123.5401433815214,College,exec-managerial,Vehicle Theft,Front Collision,Major Damage,None,Toyota,2001,87475.09161760937,Y
+227,27,IL,250/500,500,969.5971068648271,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2014,38485.843076231096,N
+107,69,IL,500/1000,1000,932.6541801115541,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Major Damage,None,Honda,2008,124080.93647327441,Y
+99,47,IL,250/500,2000,2309.4331251581452,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,Police,Ford,2004,91033.7594335771,Y
+152,22,IL,100/300,500,1329.861536638134,High School,sales,Multi-vehicle Collision,Rear Collision,Major Damage,None,Ford,2009,78900.63347344635,Y
+126,47,IL,500/1000,1000,1963.1564400002298,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2009,5929.124142781687,N
+584,49,IL,100/300,2000,2143.126015837567,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2013,13445.536177948385,N
+226,73,OH,500/1000,2000,2148.4904530646477,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2007,54479.864919556785,N
+375,67,IN,500/1000,1000,2344.3879742426693,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2013,23950.972080451178,N
+127,77,OH,500/1000,2000,932.2998898831821,High School,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2022,16448.973500045526,N
+474,65,IN,250/500,500,908.6693791262959,Masters,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,1997,56995.58205565388,N
+432,53,OH,500/1000,500,1243.3743262277198,Masters,tech-support,Single Vehicle Collision,Side Collision,Major Damage,None,Honda,2020,146073.78388994714,Y
+209,78,IL,500/1000,1000,1697.6993172166117,High School,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,1995,27789.018565116683,N
+548,36,OH,100/300,1000,1467.0784738098946,High School,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2006,15708.86376046735,N
+221,41,IN,250/500,2000,1250.655383276665,Masters,sales,Single Vehicle Collision,Front Collision,Total Loss,None,Honda,2000,133222.57805043785,Y
+242,53,OH,500/1000,500,1316.631490853196,College,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Fire,Ford,1999,67463.6781193582,N
+450,37,IN,100/300,2000,2144.822643912791,College,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2000,6156.137455740444,N
+123,22,OH,500/1000,2000,2483.186632349359,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2016,63609.51093729788,N
+553,35,IL,500/1000,1000,1958.5747102519745,Masters,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,1998,35070.405199726956,N
+578,72,IN,250/500,1000,909.0299288035516,College,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2019,48633.54581942909,N
+427,77,IL,250/500,2000,2171.4151056760365,Masters,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2001,27954.383969385857,N
+371,41,IL,100/300,1000,2482.2601740042714,High School,exec-managerial,Vehicle Theft,Front Collision,Major Damage,None,Honda,2019,79699.48911394164,Y
+133,31,IL,250/500,2000,1263.3743310532586,High School,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2007,49375.16154451279,N
+85,47,IL,500/1000,500,1128.7436367943938,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2002,59085.189019928264,N
+197,46,OH,500/1000,2000,1955.7838857101974,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2018,6472.420354074,N
+381,58,IL,500/1000,1000,2298.252312090418,College,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2013,63395.10190254173,N
+443,31,OH,100/300,2000,2179.3927545911156,Masters,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2002,14131.39982357588,N
+180,45,OH,500/1000,500,2341.723865777507,Masters,sales,Vehicle Theft,Front Collision,Trivial Damage,Police,Ford,2013,24767.971318895074,N
+82,75,OH,500/1000,2000,853.4772319182443,College,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2010,40526.39453025286,N
+142,37,OH,250/500,500,2121.466856552048,High School,sales,Single Vehicle Collision,Front Collision,Minor Damage,Police,Ford,2021,25250.374734876048,N
+265,77,IN,100/300,500,2399.082136370613,High School,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Honda,1997,91965.38426710105,Y
+84,30,IL,100/300,500,1714.4691531554058,High School,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2006,17364.25557099126,N
+277,30,OH,500/1000,500,1081.5541009972912,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2012,23352.63838622439,N
+308,48,OH,250/500,1000,1482.291607205481,High School,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Honda,1997,110329.15106120173,Y
+128,48,IN,250/500,500,1749.5748169040523,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2019,8874.663187174227,N
+399,24,IL,250/500,2000,1157.714822360581,Masters,sales,Multi-vehicle Collision,Rear Collision,Major Damage,Police,Toyota,2009,87375.34204229532,Y
+585,53,OH,500/1000,1000,1226.1151660706682,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2007,67696.18331836762,N
+515,67,IL,250/500,2000,2155.3403436017825,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Total Loss,None,Toyota,2021,110989.37416692993,Y
+369,46,OH,100/300,2000,1692.6085793241823,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2020,133728.9859058485,Y
+322,27,IL,250/500,2000,1170.73052950396,College,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2018,29540.001652919687,N
+263,41,IN,250/500,2000,1790.626509172424,College,tech-support,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2023,126283.34253025342,Y
+325,69,IN,100/300,500,1916.3168262588367,Masters,tech-support,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Toyota,2011,55323.67559521388,N
+344,69,IL,100/300,2000,2456.9728647691873,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2014,75143.77357957498,N
+434,67,IN,500/1000,500,1103.0671741474694,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Ford,1999,51058.63658468356,N
+595,31,OH,500/1000,500,1974.8251312277685,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,1996,26954.33283798289,N
+372,24,IN,250/500,2000,1539.473104589787,Masters,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2019,37302.89987738039,N
+557,70,OH,250/500,2000,1807.2268878742725,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,1998,9161.804080329552,N
+110,65,IN,500/1000,1000,1839.0643630380112,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Police,Toyota,2003,79925.7096251651,N
+67,61,IN,100/300,2000,1162.4641326222454,Masters,tech-support,Vehicle Theft,Side Collision,Minor Damage,Police,Toyota,2008,35044.653057895426,N
+159,24,OH,500/1000,2000,942.6343211079366,Masters,sales,Vehicle Theft,Rear Collision,Major Damage,Police,Ford,2010,99191.64197523767,Y
+503,47,OH,100/300,2000,2246.762795509538,High School,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Ford,2023,76988.25700538889,N
+97,26,OH,500/1000,1000,1091.1939429350443,College,sales,Multi-vehicle Collision,Front Collision,Major Damage,None,Ford,2022,145834.85836309422,Y
+273,19,OH,500/1000,500,942.7178245496325,College,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Ford,2004,11015.57808602945,N
+577,67,IN,500/1000,1000,2285.7966197422415,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2009,30004.78458272251,N
+180,25,IN,500/1000,2000,1739.6706609143957,Masters,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,None,Honda,2006,79240.29007266971,Y
+502,64,IL,500/1000,2000,2009.7331369285496,High School,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Ford,2015,75461.06657861566,N
+342,76,OH,500/1000,500,1423.4047014168145,High School,sales,Vehicle Theft,Front Collision,Minor Damage,Police,Ford,1999,9246.122985104255,N
+589,77,OH,500/1000,2000,1121.780870446018,College,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Ford,2007,38328.67717257987,N
+528,58,IL,500/1000,1000,2200.5288757910293,High School,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2012,53563.0818050928,N
+398,46,OH,500/1000,500,1019.4541249381201,College,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,Ford,2015,78669.84210167722,N
+382,57,IL,250/500,1000,1384.7330430920647,Masters,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2000,31665.152392280637,N
+34,18,IL,250/500,2000,1064.0321342494008,College,sales,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2004,136761.88661891324,Y
+473,28,IN,100/300,500,1073.5929190441113,High School,tech-support,Multi-vehicle Collision,Side Collision,Major Damage,None,Ford,2002,123518.39435513236,Y
+192,37,IL,250/500,2000,1758.1481955171103,College,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2004,60989.426162070995,N
+129,70,OH,250/500,2000,1608.481596521393,High School,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Police,Honda,2001,12414.975384201101,N
+588,22,OH,250/500,500,1896.018624285063,Masters,exec-managerial,Vehicle Theft,Rear Collision,Major Damage,None,Honda,2009,133442.28458443447,Y
+364,61,IN,500/1000,500,1266.7735826553144,High School,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2001,23457.060207158305,N
+415,60,IN,250/500,500,2354.982763986065,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Honda,2023,25156.02089673262,N
+308,25,OH,500/1000,1000,1405.8215086457649,Masters,sales,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2020,17724.581094253914,N
+334,45,OH,100/300,500,2458.5597298199464,Masters,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Honda,2021,12972.936598471355,N
+544,66,OH,100/300,500,1761.4524988786693,College,tech-support,Multi-vehicle Collision,Side Collision,Major Damage,Police,Honda,1995,88721.78570792047,Y
+138,65,IL,500/1000,2000,1687.5250709334664,College,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,2003,19732.393180455525,N
+231,79,IN,250/500,1000,1090.274140175969,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Toyota,2009,47363.68782496808,N
+384,23,IN,500/1000,2000,1200.9212882297809,College,sales,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,2002,145304.6586159845,Y
+483,41,IL,250/500,1000,876.8903725643654,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Ford,1999,37546.746926745,N
+245,66,OH,250/500,1000,2167.2778590556945,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2009,34675.2435572237,N
+157,79,IN,250/500,1000,2048.1711771990767,College,tech-support,Single Vehicle Collision,Rear Collision,Major Damage,None,Toyota,1999,112677.69740462303,Y
+310,46,IL,100/300,1000,1200.591964399468,Masters,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,1997,34575.81074251303,N
+226,32,IN,500/1000,500,1060.2742581579598,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,1997,18942.628366720026,N
+363,47,IN,250/500,1000,1052.1129491731701,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2007,11411.647801367857,N
+156,34,IL,100/300,2000,1206.1789890323596,College,sales,Vehicle Theft,Rear Collision,Total Loss,Police,Toyota,2004,128391.65096792027,Y
+542,19,IN,500/1000,500,841.9282701066184,High School,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2004,37475.369758436005,N
+360,19,IL,500/1000,2000,1376.595154003815,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2001,30205.879080667855,N
+503,45,IL,250/500,500,1389.6569185791122,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2018,14655.692159988268,N
+350,27,IL,500/1000,2000,1085.4175760685225,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2018,77702.87582974053,N
+346,70,IL,500/1000,500,1560.3956177834675,College,sales,Multi-vehicle Collision,Side Collision,Trivial Damage,Ambulance,Ford,2014,46813.869850045645,N
+206,43,IN,100/300,1000,1350.544372267936,High School,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2023,73368.47009391642,N
+302,64,OH,100/300,500,1996.8696886282526,College,sales,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,1996,96427.04049639603,Y
+554,62,IN,500/1000,2000,1376.3485345646466,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Ford,2019,74578.40981746827,N
+488,36,OH,100/300,1000,865.7314551409022,College,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Fire,Toyota,1995,36250.256240477785,N
+8,58,IN,250/500,1000,2473.098324695631,College,tech-support,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,2002,37721.701947027075,N
+121,48,IL,250/500,500,1949.6066150101885,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Toyota,1999,79803.58451103598,N
+176,75,OH,250/500,2000,1610.0214533539597,High School,tech-support,Vehicle Theft,Rear Collision,Total Loss,Police,Honda,2023,103720.55563862999,Y
+305,54,OH,500/1000,500,942.4743369281792,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2012,54374.67671923607,N
+161,24,IL,100/300,1000,2394.6478165195945,Masters,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,2006,18246.026943059216,N
+98,74,IN,250/500,500,1903.3755943559638,High School,tech-support,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Toyota,2001,72167.86093123071,N
+251,70,OH,250/500,2000,2431.535624666234,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2020,40763.21029365948,N
+218,19,OH,100/300,1000,1246.1757150743135,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2019,47017.334014869695,N
+73,79,IL,100/300,1000,1469.68606369862,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Toyota,2012,61080.9365699471,N
+28,56,IL,500/1000,500,1231.2803016504704,Masters,exec-managerial,Single Vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2005,17897.78013826572,N
+408,38,IN,500/1000,500,1787.9080798793943,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,1996,94562.0692099932,Y
+156,42,IL,250/500,1000,1966.0796752039732,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,Ford,2000,19408.07293995668,N
+192,36,IL,100/300,500,1543.916164381449,High School,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,2001,38312.943857585786,N
+184,19,IN,250/500,1000,1915.902328190444,Masters,sales,Vehicle Theft,Rear Collision,Total Loss,None,Honda,2002,53234.52879188976,Y
+301,44,IL,100/300,1000,1074.7362870121187,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Total Loss,None,Honda,2017,54635.32694342795,Y
+100,56,OH,100/300,500,1007.829997784861,Masters,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1998,26153.17660922533,N
+107,35,IN,500/1000,500,2159.9099825942994,High School,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2016,24702.322392267622,N
+19,18,IL,250/500,500,2329.8181911757038,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,1996,31027.1018994227,N
+468,73,IL,100/300,1000,1793.0749431692834,Masters,sales,Vehicle Theft,Rear Collision,Minor Damage,Fire,Ford,2008,50080.75992547945,N
+587,68,IN,100/300,2000,1911.0557773286423,College,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2022,63553.84967798917,N
+290,37,IN,250/500,2000,2339.479300294167,Masters,tech-support,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Honda,2010,5716.863961105144,N
+93,21,IN,100/300,2000,888.7144863428168,Masters,tech-support,Vehicle Theft,Front Collision,Minor Damage,Fire,Ford,2013,52974.64880349057,N
+450,79,OH,100/300,500,1325.7224799627404,High School,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2021,46800.879853735016,N
+214,59,IL,250/500,500,2285.305598167226,Masters,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Ford,2001,35595.15282907222,N
+509,37,OH,500/1000,1000,2078.104860324631,Masters,exec-managerial,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Honda,2004,24852.117232711254,N
+561,36,OH,100/300,500,1959.054579183457,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Ambulance,Ford,2022,15812.244513074618,N
+109,71,IL,100/300,500,826.5326423139435,High School,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2004,40342.75154687358,N
+498,31,IL,250/500,1000,2452.8416629609083,Masters,tech-support,Multi-vehicle Collision,Side Collision,Total Loss,None,Ford,2008,62854.59576045105,Y
+562,22,IL,100/300,500,1104.9007107497382,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Honda,2018,5047.959564540118,N
+382,76,OH,500/1000,2000,1295.9306082066137,College,exec-managerial,Vehicle Theft,Rear Collision,Trivial Damage,Ambulance,Ford,1999,14685.230304975074,N
+585,39,OH,100/300,2000,1640.2664143904117,College,exec-managerial,Vehicle Theft,Rear Collision,Total Loss,Police,Ford,2010,50112.86225269827,Y
+245,75,OH,250/500,1000,1176.8285332485602,College,sales,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Toyota,2016,17695.375800445872,N
+163,79,IN,250/500,2000,1150.696085623018,College,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Ambulance,Toyota,2004,18947.24180435989,N
+263,24,IL,250/500,1000,1342.04807519219,College,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,Ford,2014,38711.011900618665,N
+188,48,OH,100/300,1000,2194.5865255808017,High School,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Ambulance,Ford,2010,42120.69064264766,N
+414,57,IL,100/300,2000,2089.898376193192,Masters,sales,Single Vehicle Collision,Front Collision,Trivial Damage,Fire,Ford,2001,34152.35733699519,N
+483,52,OH,100/300,2000,1166.6667336467801,High School,tech-support,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2018,31634.9911486843,N
+223,27,OH,250/500,1000,1229.817431380774,College,sales,Multi-vehicle Collision,Rear Collision,Trivial Damage,Police,Ford,2014,79526.68944122517,N
+255,65,IL,250/500,1000,1605.0012768390131,Masters,sales,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,2003,62720.41193377809,Y
+186,71,OH,100/300,500,1240.2973726977693,Masters,sales,Vehicle Theft,Rear Collision,Trivial Damage,Ambulance,Ford,2004,18709.140002367472,N
+356,72,OH,250/500,2000,1477.7207887813006,Masters,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Fire,Ford,1995,43771.30822517057,N
+79,52,OH,500/1000,500,1274.4024712058922,Masters,exec-managerial,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Ford,2001,36971.067969090116,N
+507,38,IL,500/1000,2000,1072.4989054954087,High School,exec-managerial,Single Vehicle Collision,Rear Collision,Total Loss,Police,Ford,2014,57227.20122552369,Y
+221,30,IL,100/300,500,2157.8735532184014,College,sales,Vehicle Theft,Side Collision,Total Loss,None,Toyota,2020,140390.20062837214,Y
+11,18,IL,500/1000,500,1388.1532292719442,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2002,76327.46935614546,N
+221,31,IL,500/1000,2000,2227.7612735458715,College,sales,Vehicle Theft,Front Collision,Trivial Damage,Ambulance,Toyota,2021,59318.05901100594,N
+216,22,IL,250/500,2000,2224.853581139807,High School,sales,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,2022,95094.43221762271,Y
+561,69,OH,500/1000,1000,1605.017399728114,Masters,sales,Single Vehicle Collision,Side Collision,Minor Damage,Police,Honda,1999,61880.63975684621,N
+437,55,IL,100/300,2000,866.187302391931,College,sales,Single Vehicle Collision,Side Collision,Minor Damage,Fire,Honda,1999,9639.606828747033,N
+89,60,IL,100/300,500,1286.0768514117801,College,tech-support,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,Toyota,2019,69622.44546841606,N
+562,25,OH,100/300,2000,1705.077768285752,High School,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2011,68803.08437963735,N
+42,38,OH,250/500,2000,1661.0433635469724,Masters,sales,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Toyota,2005,48304.94503498182,N
+379,52,IL,100/300,500,1374.7811578296005,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Honda,1998,61985.518032523985,N
+543,38,OH,100/300,500,2431.892172058103,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Ford,2019,56193.66273819598,N
+192,20,IN,250/500,2000,846.2442648163087,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Trivial Damage,Police,Honda,2012,42345.35400467047,N
+87,71,IN,100/300,500,1813.8970451938985,College,tech-support,Multi-vehicle Collision,Side Collision,Trivial Damage,Ambulance,Toyota,2019,64996.111121928676,N
+583,28,OH,500/1000,2000,2418.8033852067647,College,sales,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2020,16194.642274160466,N
+161,47,OH,250/500,500,1632.0636377654168,High School,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Honda,1999,66109.71294949821,N
+29,42,OH,250/500,500,1738.2320714417929,Masters,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2016,10521.369615026126,N
+33,62,OH,250/500,2000,1139.2987428601673,College,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Ford,2016,68540.71156800413,N
+187,57,OH,500/1000,1000,1309.852182411014,Masters,tech-support,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,Ford,2005,29341.39295243748,N
+355,26,IL,500/1000,1000,1451.2067806285945,College,sales,Multi-vehicle Collision,Front Collision,Trivial Damage,Police,Toyota,2012,47223.61283864493,N
+512,34,IL,100/300,500,1465.1706541918074,High School,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Honda,2012,28756.14864876589,N
+390,65,IL,100/300,1000,826.681390082159,College,tech-support,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,2012,23701.423318002646,N
+61,78,IL,500/1000,2000,1098.1991958141987,College,tech-support,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,1995,54687.26548882088,N
+278,39,IN,250/500,1000,1505.2121422112218,College,exec-managerial,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,Honda,2008,23629.745655045357,N
+425,44,OH,500/1000,2000,1669.251724223915,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2010,54500.19534309496,N
+467,26,OH,250/500,2000,2215.055121716957,High School,sales,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,1996,136072.85593880847,Y
+293,74,IN,500/1000,500,1089.7364431959932,College,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,Police,Honda,1999,62661.982904502365,Y
+185,24,IN,500/1000,2000,2492.461623699799,Masters,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,Police,Ford,1998,81518.72901539638,Y
+282,43,OH,250/500,500,1583.6243739924107,High School,exec-managerial,Vehicle Theft,Front Collision,Trivial Damage,Fire,Honda,1997,11728.353203977553,N
+140,43,IL,250/500,2000,1236.1744841830794,College,tech-support,Vehicle Theft,Rear Collision,Total Loss,Police,Ford,2021,136467.77525856503,Y
+3,63,IL,100/300,2000,1066.0634284367761,Masters,sales,Vehicle Theft,Side Collision,Minor Damage,Fire,Toyota,2019,69331.92183553334,N
+113,51,OH,250/500,1000,802.9321975867292,Masters,tech-support,Vehicle Theft,Rear Collision,Minor Damage,Fire,Honda,2000,29076.008294647523,N
+493,71,IL,500/1000,1000,1592.439951528284,High School,exec-managerial,Multi-vehicle Collision,Side Collision,Total Loss,Police,Honda,1998,138843.1705144096,Y
+227,75,IN,250/500,1000,2254.5670586098972,High School,tech-support,Vehicle Theft,Side Collision,Total Loss,Police,Ford,2019,103377.63937350377,Y
+304,66,IN,100/300,1000,1182.9911161663254,High School,tech-support,Vehicle Theft,Front Collision,Trivial Damage,Police,Toyota,2021,76166.12186745979,N
+251,31,IL,500/1000,500,1715.1598597416992,High School,tech-support,Multi-vehicle Collision,Rear Collision,Trivial Damage,Fire,Ford,2005,64844.852563348664,N
+141,34,IL,250/500,500,2122.2806438546595,College,exec-managerial,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Toyota,2006,67354.31308003093,N
+314,67,IL,100/300,500,872.991463275119,Masters,sales,Multi-vehicle Collision,Side Collision,Minor Damage,Police,Toyota,2013,53734.30456344685,N
+485,26,IL,250/500,1000,1758.4231116730152,High School,tech-support,Multi-vehicle Collision,Front Collision,Trivial Damage,Fire,Honda,2012,37852.38373508523,N
+222,24,IN,500/1000,1000,2307.7850737391927,High School,exec-managerial,Vehicle Theft,Front Collision,Minor Damage,Police,Toyota,2010,68434.13500390155,N
+550,23,IL,500/1000,2000,2478.9128166725777,High School,sales,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2000,41919.23047842083,N
+335,33,OH,500/1000,500,2111.130291045233,College,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Ford,2009,77169.46161692592,Y
+433,60,IL,500/1000,2000,1921.3146059999854,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Ford,1998,144435.20834717504,Y
+32,56,OH,500/1000,2000,962.2865537897083,Masters,tech-support,Vehicle Theft,Rear Collision,Total Loss,None,Toyota,2013,117300.91009630523,Y
+3,26,OH,100/300,2000,1316.919484126437,High School,exec-managerial,Single Vehicle Collision,Front Collision,Total Loss,None,Toyota,2013,130882.30999827948,Y
+331,19,IL,500/1000,500,849.3659305216165,High School,exec-managerial,Single Vehicle Collision,Front Collision,Major Damage,None,Ford,2012,62204.356202981275,Y
+90,62,OH,250/500,1000,2207.1235712447137,College,tech-support,Vehicle Theft,Front Collision,Minor Damage,Ambulance,Toyota,2013,19796.623153780136,N
+216,29,IN,250/500,500,950.072928046296,College,exec-managerial,Vehicle Theft,Side Collision,Minor Damage,Police,Ford,2010,30386.439392695152,N
+498,42,OH,500/1000,1000,2306.7638190205216,Masters,exec-managerial,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,Toyota,1998,15917.581898937588,N
+27,23,IN,250/500,500,2451.2035866285273,Masters,sales,Multi-vehicle Collision,Front Collision,Minor Damage,Police,Ford,2006,32867.983138715004,N
+133,35,IL,500/1000,1000,1330.3516221351151,College,sales,Vehicle Theft,Rear Collision,Major Damage,None,Toyota,2009,142232.55782209328,Y
+421,32,IL,500/1000,500,1245.678647694959,Masters,tech-support,Single Vehicle Collision,Front Collision,Total Loss,None,Toyota,2015,58051.655859151186,Y
+552,54,OH,100/300,500,1117.643333070588,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2022,60969.95459991538,N
+131,38,IL,100/300,2000,1279.5024265037493,Masters,tech-support,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,Honda,2015,40130.71587682691,N
+196,67,OH,250/500,1000,1089.1816994205292,High School,exec-managerial,Multi-vehicle Collision,Front Collision,Trivial Damage,Ambulance,Toyota,1995,16546.799431388165,N
+67,69,OH,250/500,2000,1413.371604617777,High School,exec-managerial,Single Vehicle Collision,Front Collision,Minor Damage,Fire,Honda,2016,57617.265536713814,N
+425,54,IN,250/500,2000,2363.2500667825843,High School,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2009,49864.54088884201,N
+290,18,IL,250/500,500,2093.372820432831,High School,sales,Vehicle Theft,Side Collision,Minor Damage,Police,Honda,2006,24275.46741668242,N
+210,47,OH,250/500,2000,2474.5575365101313,College,exec-managerial,Vehicle Theft,Front Collision,Total Loss,None,Toyota,2001,76303.77990850332,Y
+139,35,IN,100/300,500,1888.4432272031859,College,sales,Single Vehicle Collision,Side Collision,Trivial Damage,Police,Toyota,2015,63450.21989896152,N
+207,72,IL,100/300,500,2219.55093415364,High School,exec-managerial,Single Vehicle Collision,Side Collision,Total Loss,None,Ford,2012,61675.296715800854,Y
+279,65,IL,250/500,500,1872.8118228850838,Masters,exec-managerial,Multi-vehicle Collision,Front Collision,Total Loss,None,Honda,2017,107887.30435721895,Y
+60,52,IN,100/300,500,1954.8364179422058,Masters,tech-support,Single Vehicle Collision,Front Collision,Minor Damage,Police,Honda,2007,71655.1842039969,N
+597,40,IN,100/300,500,1824.4759661855792,College,exec-managerial,Multi-vehicle Collision,Side Collision,Major Damage,None,Honda,2007,77320.35060502324,Y
+405,25,IL,100/300,1000,2298.1241981484295,Masters,tech-support,Single Vehicle Collision,Rear Collision,Total Loss,None,Ford,2020,114062.15490576887,Y
+527,61,IL,250/500,1000,2473.2246030351935,College,exec-managerial,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,Ford,2020,27675.782137925667,N
+234,35,OH,250/500,2000,2288.610759046796,College,tech-support,Vehicle Theft,Side Collision,Trivial Damage,Police,Honda,1998,51990.97413107728,N
+75,59,IL,250/500,2000,987.3959448260956,Masters,sales,Vehicle Theft,Rear Collision,Minor Damage,Police,Ford,2008,74954.92028152713,N
+133,64,IN,250/500,2000,1314.2567325973996,College,tech-support,Multi-vehicle Collision,Rear Collision,Major Damage,None,Toyota,2023,78403.52906507776,Y
